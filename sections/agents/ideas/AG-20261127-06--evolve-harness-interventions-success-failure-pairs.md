@@ -13,7 +13,7 @@ scores: {novelty: 4, leverage: 4, evidence: 4, generality: 3, actionability: 4, 
 power: 76
 evidence: B
 first_seen: '2026-11-27'
-last_updated: '2026-11-27'
+last_updated: '2026-12-04'
 sources:
 - {arxiv: '2611.33757', title: 'TransHarness: From Benchmark Overfitting to Transferable Harness Evolution', role: origin}
 related:
@@ -21,6 +21,7 @@ related:
 - {id: AG-20261126-09, rel: alternative-to}
 - {id: AG-20261127-08, rel: has-variant}
 - {id: AG-20261127-11, rel: alternative-to}
+- {id: AG-20261204-10, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -108,6 +109,7 @@ Closest prior work, named by the authors: Meta-Harness (search over code, scores
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-04: +relation alternative-to AG-20261204-10.
 - 2026-11-27: +relation alternative-to AG-20261127-11.
 - 2026-11-27: +relation has-variant AG-20261127-08.
 - 2026-11-27: created from bulletin 2026-11-27 (#6).

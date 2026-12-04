@@ -13,12 +13,13 @@ scores: {novelty: 4, leverage: 4, evidence: 3, generality: 3, actionability: 4, 
 power: 72
 evidence: C
 first_seen: '2026-11-27'
-last_updated: '2026-11-27'
+last_updated: '2026-12-04'
 sources:
 - {arxiv: '2611.34624', title: 'HoMe: Toward Practical Harness Optimization of Memory Systems for AI Assistants', role: origin}
 related:
 - {id: AG-20261127-06, rel: alternative-to}
 - {id: AG-20261126-09, rel: alternative-to}
+- {id: AG-20261204-04, rel: combines-with}
 superseded_by: null
 ---
 
@@ -97,4 +98,5 @@ Prior work named by the authors: MemPro, an automated harness optimizer whose ca
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-04: +relation combines-with AG-20261204-04.
 - 2026-11-27: created from bulletin 2026-11-27 (#11).

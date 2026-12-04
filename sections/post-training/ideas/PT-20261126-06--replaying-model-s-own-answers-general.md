@@ -13,10 +13,11 @@ scores: {novelty: 3, leverage: 4, evidence: 4, generality: 3, actionability: 5, 
 power: 73
 evidence: B
 first_seen: '2026-11-26'
-last_updated: '2026-11-26'
+last_updated: '2026-12-03'
 sources:
 - {arxiv: '2611.32918', title: 'InstructReplay: Replaying Assistant Turns to Preserve General Behavior During Factual Fine-Tuning', role: origin}
-related: []
+related:
+- {id: PT-20261203-07, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -110,4 +111,5 @@ Replay for forgetting is classic (Learning without Forgetting, rehearsal methods
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-03: +relation alternative-to PT-20261203-07.
 - 2026-11-26: created from bulletin 2026-11-26 (#6).
