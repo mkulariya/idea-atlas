@@ -13,13 +13,14 @@ scores: {novelty: 3, leverage: 4, evidence: 4, generality: 3, actionability: 5, 
 power: 73
 evidence: B
 first_seen: '2026-11-25'
-last_updated: '2026-12-03'
+last_updated: '2026-12-07'
 sources:
 - {arxiv: '2611.28341', title: 'When Tools Fail, Agents Fabricate: Silent Failure and Verification-First Oversight in Tool-Using LLM Agents', role: origin}
 related:
 - {id: AG-20261125-01, rel: alternative-to}
 - {id: AG-20261125-04, rel: combines-with}
 - {id: ENV-20261203-06, rel: combines-with}
+- {id: AG-20261207-07, rel: combines-with}
 superseded_by: null
 ---
 
@@ -104,5 +105,6 @@ Connections: it is the mitigation paired with idea 1 for the checkable fraction 
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-07: +relation combines-with AG-20261207-07.
 - 2026-12-03: +relation combines-with ENV-20261203-06.
 - 2026-11-25: created from bulletin 2026-11-25 (#10).

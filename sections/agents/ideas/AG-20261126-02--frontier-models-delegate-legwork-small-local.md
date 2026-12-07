@@ -13,13 +13,14 @@ scores: {actionability: 4, evidence: 4, generality: 3, leverage: 4, novelty: 3, 
 power: 71
 evidence: B
 first_seen: '2026-11-26'
-last_updated: '2026-12-04'
+last_updated: '2026-12-07'
 sources:
 - {arxiv: '2611.33098', title: 'Delegent: A Multi-Agent Harness That Reduces Cost without Sacrificing Performance', role: origin}
 related:
 - {id: AG-20261127-07, rel: has-variant}
 - {id: PT-20261203-05, rel: alternative-to}
 - {id: AG-20261204-01, rel: alternative-to}
+- {id: AG-20261207-02, rel: combines-with}
 superseded_by: null
 ---
 
@@ -112,6 +113,7 @@ Cascades (FrugalGPT) and routers (RouteLLM) pick one model per query; Minions ha
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-07: +relation combines-with AG-20261207-02.
 - 2026-12-04: +relation alternative-to AG-20261204-01.
 - 2026-12-03: +relation alternative-to PT-20261203-05.
 - 2026-11-27: +relation has-variant AG-20261127-07.

@@ -10,7 +10,7 @@ _Last revised: not yet. The agent rewrites this paragraph (at most 250 words, da
 Generated from the idea files; highest power first.
 
 <!-- BEGIN:GENERATED -->
-_27 ideas filed here, 2 cross-listed from other sections._
+_31 ideas filed here, 2 cross-listed from other sections._
 
 ### architectures-scaffolds
 _Agent loops and system designs (planner-executor, reflection, routing, orchestration of a single agent)._
@@ -22,13 +22,14 @@ _Agent loops and system designs (planner-executor, reflection, routing, orchestr
 ### tool-use
 _Tool and function calling, tool selection, tool creation, tool protocols such as MCP._
 
-- [AG-20261125-01](ideas/AG-20261125-01--agents-fabricate-ingesting-partial-tool-output.md) **Agents fabricate by ingesting partial tool output as valid, not by retrying** — Agents accept plausible but truncated tool results as valid on first contact, fabricating 38% of the time on partial-data faults, while agents that retry visibly failing calls usually report failure honestly. · emerging · 79 · 2026-11-26
-- [AG-20261125-10](ideas/AG-20261125-10--check-agent-s-answer-against-tool.md) **Check an agent's answer against its tool outputs in code before any LLM judge** — A monitor extracts the values an answer asserts, vetoes those absent from or not recomputable from tool outputs, and sends a corrective directive rather than a hard block, cutting fabrication from 17.3% to 10.8%. · emerging · 73 · 2026-12-03
+- [AG-20261125-01](ideas/AG-20261125-01--agents-fabricate-ingesting-partial-tool-output.md) **Agents fabricate by ingesting partial tool output as valid, not by retrying** — Agents accept plausible but truncated tool results as valid on first contact, fabricating 38% of the time on partial-data faults, while agents that retry visibly failing calls usually report failure honestly. · emerging · 79 · 2026-12-07
+- [AG-20261125-10](ideas/AG-20261125-10--check-agent-s-answer-against-tool.md) **Check an agent's answer against its tool outputs in code before any LLM judge** — A monitor extracts the values an answer asserts, vetoes those absent from or not recomputable from tool outputs, and sends a corrective directive rather than a hard block, cutting fabrication from 17.3% to 10.8%. · emerging · 73 · 2026-12-07
+- [AG-20261207-07](ideas/AG-20261207-07--small-tool-using-agents-flag-corrupted.md) **Small tool-using agents flag corrupted results as untrustworthy yet still act on them** — In a preregistered paired test, sub-8B tool-using models often say a corrupted tool result is untrustworthy yet still act on it, while a linear probe decodes the corruption signal. · emerging · 72 · 2026-12-07
 
 ### planning-search
 _Planning, lookahead, tree search and test-time compute over actions._
 
-- [AG-20261204-05](ideas/AG-20261204-05--chained-world-models-leave-per-connection.md) **Chained world models leave per-connection error that makes plan search overconfident** — Chaining separately trained world models leaves an unobserved error at each connection; sampling calibrated per-connection errors in Monte Carlo rollouts and scoring plans by expected return and failure probability removes search's overconfidence. · emerging · 80 · 2026-12-04
+- [AG-20261204-05](ideas/AG-20261204-05--chained-world-models-leave-per-connection.md) **Chained world models leave per-connection error that makes plan search overconfident** — Chaining separately trained world models leaves an unobserved error at each connection; sampling calibrated per-connection errors in Monte Carlo rollouts and scoring plans by expected return and failure probability removes search's overconfidence. · emerging · 80 · 2026-12-07
 
 ### memory-context
 _Long-horizon memory, context management, compression, retrieval memory, state tracking._
@@ -43,6 +44,8 @@ _Long-horizon memory, context management, compression, retrieval memory, state t
 ### coding-agents
 _Software-engineering and coding agents, repository-level work, debugging, code review._
 
+- [AG-20261207-05](ideas/AG-20261207-05--teach-coding-agents-forecast-hidden-test.md) **Teach coding agents to forecast hidden test and render results, not the next observation** — Fine-tuning a coding agent to write verified forecasts of hidden test results and rendered output into its reasoning lifts resolved tasks about 7-10 points over plain agent SFT, while observation-level forecasts hurt. · emerging · 77 · 2026-12-07
+- [AG-20261207-02](ideas/AG-20261207-02--swapping-coding-agent-harnesses-moves-cost.md) **Swapping coding-agent harnesses moves cost up to 5.1x with no detectable success gap** — Fixing the model and pairing tasks, three coding harnesses differ in cost by up to 5.1x while success gaps rarely survive correction; tool definitions and subagents carry most of the bill. · emerging · 71 · 2026-12-07
 - [AG-20261127-10](ideas/AG-20261127-10--no-ai-review-effort-level-rejects.md) **No AI review effort level rejects most wrong patches; medium suffices only for Opus** — Sweeping reviewer reasoning effort on 90 agent-written patches, higher effort caught more wrong patches for all three models, but even the best setting accepted at least 45%. · emerging · 66 · 2026-11-27
 
 ### computer-web-agents
@@ -59,13 +62,14 @@ _No ideas yet._
 _Multiple agents that communicate, debate, divide labor or are orchestrated together._
 
 - [AG-20261204-01](ideas/AG-20261204-01--handoff-designs-parallel-subagents-fail-replicate.md) **Handoff designs for parallel subagents fail to replicate; one shared context is cheapest.** — Crossing visibility, handoff form and merger reread for parallel subagents gave effects that flipped sign across task sets, while one agent reading the whole request was cheapest. · emerging · 76 · 2026-12-04
-- [AG-20261126-02](ideas/AG-20261126-02--frontier-models-delegate-legwork-small-local.md) **Frontier models that delegate legwork to small local models cut cost by two thirds** — Route subagent calls to a small local model and tell the frontier model that its own turns are expensive; coding cost falls to a third with no fewer tasks resolved. · emerging · 71 · 2026-12-04
+- [AG-20261126-02](ideas/AG-20261126-02--frontier-models-delegate-legwork-small-local.md) **Frontier models that delegate legwork to small local models cut cost by two thirds** — Route subagent calls to a small local model and tell the frontier model that its own turns are expensive; coding cost falls to a third with no fewer tasks resolved. · emerging · 71 · 2026-12-07
 - [AG-20261127-07](ideas/AG-20261127-07--profile-solo-traces-tell-lead-model.md) **Profile solo traces to tell a lead model which subtasks to delegate** — Profiling both models on past tasks assigns each recurring subtask a delegate, conditional or keep tier; putting that table in the lead's prompt lifts ViBench from 70.2 to 78.5 at 19% lower cost. · emerging · 60 · 2026-12-03
 
 ### self-improvement
 _Agents that improve themselves at run time (skill libraries, self-generated tools, experience reuse)._
 
 - [AG-20261125-04](ideas/AG-20261125-04--self-improving-agents-write-runtime-checks.md) **Self-improving agents write runtime checks that stay silent on most failures they can repair** — Agents that self-improve programs to high task scores write runtime checks that miss 52–89% of failures after an environment change, though the same agents repair most of those failures when called. · emerging · 77 · 2026-11-26
+- [AG-20261207-06](ideas/AG-20261207-06--measure-recursive-self-improvement-editor-advantage.md) **Measure recursive self-improvement by editor advantage on a fixed target, not benchmark curves** — Comparing an evolved agent and its parent as editors of the same fixed target under equal budgets separates skill at improving from headroom; evolved editors were not reliably better across five models. · emerging · 76 · 2026-12-07
 - [AG-20261126-09](ideas/AG-20261126-09--unguided-coding-agents-optimize-other-agents.md) **Unguided coding agents optimize other agents better than published methods; guidance adds little** — Handing an off-the-shelf coding agent a task prompt, train split and dollar budget to edit a target agent beat every published optimizer on five benchmarks, while added guidance skills and subagents did not help. · emerging · 74 · 2026-12-04
 - [AG-20261203-09](ideas/AG-20261203-09--train-agents-propose-revision-position-replacement.md) **Train agents to propose a revision position and replacement action from their own failures** — Failed episodes become training tasks: the policy proposes where to revise and what action to substitute, and a restored-state rerun scored by the original reward trains one shared policy for acting and revising. · emerging · 74 · 2026-12-03
 
@@ -86,7 +90,7 @@ _Prompt injection, sandboxing, monitoring, oversight, reliability and misuse of 
 ### agent-training
 _Training recipes specific to agents (trajectory data, agentic SFT, agent RL setups)._
 
-- [AG-20261123-06](ideas/AG-20261123-06--weights-fine-tuned-under-one-agent.md) **Weights fine-tuned under one agent harness collapse under another** — Weights fine-tuned on trajectories from their own evolved harness score 19.8% under that harness but 2.6% under a reference harness, so harness revisions reopen the training decision. · replicated · 79 · 2026-11-26
+- [AG-20261123-06](ideas/AG-20261123-06--weights-fine-tuned-under-one-agent.md) **Weights fine-tuned under one agent harness collapse under another** — Weights fine-tuned on trajectories from their own evolved harness score 19.8% under that harness but 2.6% under a reference harness, so harness revisions reopen the training decision. · replicated · 79 · 2026-12-07
 
 ### other
 _Fits no subtopic above; review weekly._

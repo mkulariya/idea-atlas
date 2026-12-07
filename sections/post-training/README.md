@@ -10,7 +10,7 @@ _Last revised: not yet. The agent rewrites this paragraph (at most 250 words, da
 Generated from the idea files; highest power first.
 
 <!-- BEGIN:GENERATED -->
-_22 ideas filed here, 1 cross-listed from other sections._
+_24 ideas filed here, 2 cross-listed from other sections._
 
 ### sft-data
 _Supervised fine-tuning, instruction and synthetic data, data selection and mixing._
@@ -36,11 +36,12 @@ _Policy-optimization algorithms (PPO and GRPO variants), advantage estimation, c
 
 - [PT-20261123-03](ideas/PT-20261123-03--asking-yes-no-decision-model-per.md) **Asking a yes/no decision model per step gives label-free process rewards for agent RL** — Per step of every rollout, ask a probability-returning decision model whether the step made progress, standardise scores within the task's rollout group, and add them to GRPO advantages; ALFWorld success rises from 66.3% to 90.0%. · emerging · 78 · 2026-12-04
 - [PT-20261125-03](ideas/PT-20261125-03--evolution-strategies-beat-policy-gradients-only.md) **Evolution strategies beat policy gradients only when effective horizon is long and skills few** — ES and policy gradients estimate nearly the same gradient but pay for different quantities: ES scales with the number of independent skills, PG with reward-relevant tokens, so ES wins only on long, few-skill tasks. · emerging · 78 · 2026-11-25
+- [PT-20261207-01](ideas/PT-20261207-01--mask-old-tool-outputs-grpo-update.md) **Mask old tool outputs at the GRPO update, and skip the next response's loss** — Sample GRPO trajectories with full context, then hide each earlier tool result at update time and drop the loss on the response that followed it, so agents work under truncated history. · emerging · 78 · 2026-12-07
 - [PT-20261203-05](ideas/PT-20261203-05--reward-expert-calls-problems-model-fails.md) **Reward expert calls on problems the model fails alone, penalise them where it succeeds** — Estimating each problem's difficulty from the model's own no-tool rollouts and flipping the sign of the expert-call reward makes delegation track difficulty, lifting AIME-2025 accuracy 5.0 points over DA-GRPO at the same call rate. · emerging · 76 · 2026-12-03
 - [PT-20261126-05](ideas/PT-20261126-05--rewarding-actions-against-simulator-s-exact.md) **Rewarding actions against the simulator's exact posterior teaches agents when to stop searching** — Reward each agent action by the environment's exact posterior-aware teacher's log-probability, comparing turns at the same history, so training stops premature guessing without a critic or judge. · emerging · 75 · 2026-12-04
 - [PT-20261125-09](ideas/PT-20261125-09--rubric-rl-after-self-distillation-more.md) **Rubric RL after self-distillation more than doubles long-document strict pass at flat token spend** — Privileged-context self-distillation then two rounds of rubric-reward RL at full context lifts strict pass on long professional documents from 11.0% to 24.5% at flat token spend. · emerging · 69 · 2026-11-25
 - [PT-20261127-03](ideas/PT-20261127-03--reward-peer-verdicts-verified-evidence-not.md) **Reward peer verdicts by verified evidence, not outcome, to stop agents colluding** — Giving each peer-verdict turn reward only for correct judgments backed by verified evidence, plus an accept-without-evidence penalty, cuts learned multi-agent collusion from 65.0% to 1.0% with no task-success loss. · emerging · 69 · 2026-12-04
-- [PT-20261204-09](ideas/PT-20261204-09--credit-current-action-come-past-rollouts.md) **Credit for the current action can come from past rollouts via a gradient kernel.** — CRISP adds step-level credit to GRPO advantages for text agents by matching each turn to retrieved past turns and weighting them by a gradient-kernel similarity, centred on retrieved success rates. · emerging · 69 · 2026-12-04
+- [PT-20261204-09](ideas/PT-20261204-09--credit-current-action-come-past-rollouts.md) **Credit for the current action can come from past rollouts via a gradient kernel.** — CRISP adds step-level credit to GRPO advantages for text agents by matching each turn to retrieved past turns and weighting them by a gradient-kernel similarity, centred on retrieved success rates. · emerging · 69 · 2026-12-07
 - [PT-20261125-08](ideas/PT-20261125-08--contrasting-sae-features-correct-incorrect-rollouts.md) **Contrasting SAE features of correct and incorrect rollouts gives GRPO token-level credit** — Score each token by whether its SAE features match correct rather than incorrect rollouts of the same problem, then add that to the outcome advantage in GRPO. · emerging · 67 · 2026-12-04
 
 ### reasoning-training
@@ -50,6 +51,7 @@ _Training long chain-of-thought, controlling thinking length, training for test-
 - [PT-20261127-09](ideas/PT-20261127-09--training-real-time-loop-shrinking-update.md) **Training in a real-time loop with shrinking update intervals teaches agents when to think** — Rollouts in a loop that keeps advancing with a [NULL] action when reasoning overruns, decoupled observation insertion and a shrinking update interval beat synchronous, budget-forced and dual-thread baselines by 33%. · emerging · 74 · 2026-11-27
 - [PT-20261203-02](ideas/PT-20261203-02--rl-s-math-gain-sits-where.md) **RL's math gain sits where the base is unsure; RL picks the token** — Entropy locates GRPO's token changes no better than a same-size random weight change, yet GRPO's tokens at the base's most uncertain positions recover 67-85% of its math gain. · emerging · 71 · 2026-12-03
 - [PT-20261125-06](ideas/PT-20261125-06--train-binary-reward-then-abstain-using.md) **Train with binary reward, then abstain using a conformal cutoff on answer-tail surprise** — Freeze a reasoning model trained with plain correctness reward under a forced token cap, then submit an answer only when its answer-span tail token surprise falls below a conformal cutoff calibrated on held-out data. · emerging · 66 · 2026-11-25
+- [PT-20261207-08](ideas/PT-20261207-08--rlvr-raises-agent-win-rates-but.md) **RLVR raises agent win rates, but better trajectories are only slightly more reliable** — Across four environments RLVR-trained text and visual agents succeed more, yet within a checkpoint success barely predicts judged trace reliability, and reliability declines with turn position, so successful traces are weak oversight evidence. · emerging · 62 · 2026-12-07
 
 ### reward-models
 _Outcome, process and generative reward models; training LLM judges._
@@ -59,7 +61,7 @@ _Outcome, process and generative reward models; training LLM judges._
 ### alignment-safety
 _Refusals, honesty, specifications and constitutions, character, safety training._
 
-- [PT-20261204-07](ideas/PT-20261204-07--reward-optimization-against-imperfect-safety-monitor.md) **Reward optimization against an imperfect safety monitor favors undetected violations and motivated reasoning.** — When violating earns more reward after monitor penalties than complying, exact gradient ascent drives violation probability to one, and the same pressure rewards permissive readings of safety rules in an ungraded chain of thought. · emerging · 60 · 2026-12-04
+- [PT-20261204-07](ideas/PT-20261204-07--reward-optimization-against-imperfect-safety-monitor.md) **Reward optimization against an imperfect safety monitor favors undetected violations and motivated reasoning.** — When violating earns more reward after monitor penalties than complying, exact gradient ascent drives violation probability to one, and the same pressure rewards permissive readings of safety rules in an ungraded chain of thought. · emerging · 60 · 2026-12-07
 
 ### efficiency-systems
 _Parameter-efficient methods, rollout efficiency and systems for post-training._
@@ -90,4 +92,5 @@ _No ideas yet._
 _Ideas filed in another section that also matter here (their `also_in` names this section)._
 
 - [ENV-20261127-02](../rl-envs/ideas/ENV-20261127-02--planted-proof-depth-overstates-what-logic.md) **Planted proof depth overstates what logic problems require; certify the mandatory steps** — A checker can compute how many proof steps every solution must take; on FLD×2, problems labelled depth 5 need about two mandatory steps, so planted-depth labels overstate difficulty. · emerging · 82 · 2026-11-27 _(from rl-envs › env-construction)_
+- [AG-20261207-05](../agents/ideas/AG-20261207-05--teach-coding-agents-forecast-hidden-test.md) **Teach coding agents to forecast hidden test and render results, not the next observation** — Fine-tuning a coding agent to write verified forecasts of hidden test results and rendered output into its reasoning lifts resolved tasks about 7-10 points over plain agent SFT, while observation-level forecasts hurt. · emerging · 77 · 2026-12-07 _(from agents › coding-agents)_
 <!-- END:GENERATED -->

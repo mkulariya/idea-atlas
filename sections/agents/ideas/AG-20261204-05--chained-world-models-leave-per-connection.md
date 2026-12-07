@@ -13,10 +13,11 @@ scores: {novelty: 4, leverage: 4, evidence: 4, generality: 4, actionability: 4, 
 power: 80
 evidence: B
 first_seen: '2026-12-04'
-last_updated: '2026-12-04'
+last_updated: '2026-12-07'
 sources:
 - {arxiv: '2612.03945', title: 'CALICO: Why Planning Agents Become Overconfident When Composing Heterogeneous World Models', role: origin}
-related: []
+related:
+- {id: AG-20261207-05, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -116,4 +117,5 @@ Closest prior work: ensembles and pessimism in model-based RL (PETS, MOPO), per-
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-07: +relation alternative-to AG-20261207-05.
 - 2026-12-04: created from bulletin 2026-12-04 (#5).

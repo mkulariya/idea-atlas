@@ -13,12 +13,13 @@ scores: {novelty: 3, leverage: 4, evidence: 1, generality: 4, actionability: 3, 
 power: 60
 evidence: D
 first_seen: '2026-12-04'
-last_updated: '2026-12-04'
+last_updated: '2026-12-07'
 sources:
 - {arxiv: '2612.04113', title: Reward Optimization Favors Undetected Violations and Motivated Reasoning, role: origin}
 related:
 - {id: ENV-20261125-02, rel: combines-with}
 - {id: PT-20261127-03, rel: alternative-to}
+- {id: ENV-20261207-03, rel: extended-by}
 superseded_by: null
 ---
 
@@ -102,4 +103,5 @@ Closest prior work, as the authors indicate: reward hacking and specification ga
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-07: +relation extended-by ENV-20261207-03.
 - 2026-12-04: created from bulletin 2026-12-04 (#7).

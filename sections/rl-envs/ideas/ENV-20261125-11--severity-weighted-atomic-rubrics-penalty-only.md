@@ -13,11 +13,12 @@ scores: {novelty: 3, leverage: 3, evidence: 3, generality: 3, actionability: 4, 
 power: 61
 evidence: C
 first_seen: '2026-11-25'
-last_updated: '2026-11-25'
+last_updated: '2026-12-07'
 sources:
 - {arxiv: '2611.30090', title: Post-Training Agents for Long-Document Reasoning, role: origin}
 related:
 - {id: PT-20261125-09, rel: variant-of}
+- {id: ENV-20261207-03, rel: combines-with}
 superseded_by: null
 ---
 
@@ -100,4 +101,5 @@ Connections: this reward is the one used in rounds two and three of idea 9, wher
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-07: +relation combines-with ENV-20261207-03.
 - 2026-11-25: created from bulletin 2026-11-25 (#11).

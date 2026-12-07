@@ -7,6 +7,10 @@ One entry per day, newest first. Past entries are never edited.
 
 
 
+
+## 2026-12-07
+- NEW: PT-20261207-01 Mask old tool outputs at the GRPO update, and skip the next response's loss; AG-20261207-02 Swapping coding-agent harnesses moves cost up to 5.1x with no detectable success gap; ENV-20261207-03 Anti-cheating judges or per-task rubrics keep terminal-agent hacking near base level; ENV-20261207-04 Train terminal agents on a small rotating pool of tasks the model sometimes solves; AG-20261207-05 Teach coding agents to forecast hidden test and render results, not the next observation; AG-20261207-06 Measure recursive self-improvement by editor advantage on a fixed target, not benchmark curves; AG-20261207-07 Small tool-using agents flag corrupted results as untrustworthy yet still act on them; PT-20261207-08 RLVR raises agent win rates, but better trajectories are only slightly more reliable; ENV-20261207-09 LLM repair loops rarely question a verifier that computes from the wrong column
+
 ## 2026-12-04
 - NEW: AG-20261204-01 Handoff designs for parallel subagents fail to replicate; one shared context is cheapest.; PT-20261204-02 Training agents to prefer true screens over counterfactual ones raises OSWorld success.; ENV-20261204-03 Turning programmatic benchmarks into GUI workbenches exposes a 56.17% to 9.17% API-to-screen completion drop.; AG-20261204-04 Updating a stored fact must also revise derived conclusions, using a dependency graph.; AG-20261204-05 Chained world models leave per-connection error that makes plan search overconfident; PT-20261204-06 Filtering synthetic rationales by action likelihood selects hindsight leaks; hide the action's arguments instead.; PT-20261204-07 Reward optimization against an imperfect safety monitor favors undetected violations and motivated reasoning.; ENV-20261204-08 Tool selection errors track missing documentation, and doc repair needs record-revealing tools; PT-20261204-09 Credit for the current action can come from past rollouts via a gradient kernel.; AG-20261204-10 Treat each playbook rule as an individual with leave-out utility; only gated edits survive.
 

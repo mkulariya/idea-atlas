@@ -13,13 +13,14 @@ scores: {actionability: 3, evidence: 4, generality: 3, leverage: 3, novelty: 4, 
 power: 69
 evidence: B
 first_seen: '2026-12-04'
-last_updated: '2026-12-04'
+last_updated: '2026-12-07'
 sources:
 - {arxiv: '2612.03272', title: 'Beyond the Rollout Group: Training Language Agents with Credit from Past Decisions', role: origin}
 related:
 - {id: PT-20261125-08, rel: alternative-to}
 - {id: PT-20261123-03, rel: alternative-to}
 - {id: PT-20261126-05, rel: alternative-to}
+- {id: PT-20261207-01, rel: combines-with}
 superseded_by: null
 ---
 
@@ -108,4 +109,5 @@ Closest prior work: GiGPO (step credit from same-state comparisons within the gr
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-07: +relation combines-with PT-20261207-01.
 - 2026-12-04: created from bulletin 2026-12-04 (#9).
