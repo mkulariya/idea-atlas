@@ -13,12 +13,13 @@ scores: {novelty: 4, leverage: 4, evidence: 4, generality: 2, actionability: 5, 
 power: 75
 evidence: B
 first_seen: '2026-12-03'
-last_updated: '2026-12-03'
+last_updated: '2026-12-10'
 sources:
 - {arxiv: '2612.01081', title: Student Decisions Also Matter in On-Policy Distillation, role: origin}
 related:
 - {id: PT-20261123-05, rel: alternative-to}
 - {id: PT-20261126-06, rel: alternative-to}
+- {id: PT-20261210-06, rel: has-variant}
 superseded_by: null
 ---
 
@@ -107,4 +108,5 @@ Closest prior work: OPD variants that refine the objective (reward extrapolation
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-10: +relation has-variant PT-20261210-06.
 - 2026-12-03: created from bulletin 2026-12-03 (#7).

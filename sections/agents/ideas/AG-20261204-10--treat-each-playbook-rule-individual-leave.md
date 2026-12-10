@@ -13,11 +13,12 @@ scores: {novelty: 4, leverage: 3, evidence: 4, generality: 3, actionability: 4, 
 power: 71
 evidence: B
 first_seen: '2026-12-04'
-last_updated: '2026-12-04'
+last_updated: '2026-12-10'
 sources:
 - {arxiv: '2612.03366', title: 'RACE: Rule-evolving Agentic Context Engineering', role: origin}
 related:
 - {id: AG-20261127-06, rel: alternative-to}
+- {id: AG-20261210-09, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -106,4 +107,5 @@ Closest prior work: ACE (append-only or monolithic playbook updates from executi
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-10: +relation alternative-to AG-20261210-09.
 - 2026-12-04: created from bulletin 2026-12-04 (#10).

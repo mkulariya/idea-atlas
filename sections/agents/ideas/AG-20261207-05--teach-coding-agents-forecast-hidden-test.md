@@ -13,11 +13,13 @@ scores: {novelty: 4, leverage: 4, evidence: 4, generality: 3, actionability: 4, 
 power: 77
 evidence: B
 first_seen: '2026-12-07'
-last_updated: '2026-12-07'
+last_updated: '2026-12-10'
 sources:
 - {arxiv: '2612.04946', title: 'Predict the Product, Not the Observation: Product-Level World Models for Coding Agents', role: origin}
 related:
 - {id: AG-20261204-05, rel: alternative-to}
+- {id: PT-20261210-01, rel: alternative-to}
+- {id: PT-20261210-07, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -89,4 +91,6 @@ Closest prior work: Code World Model (CWM; the paper mixes WM data at 30% follow
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-10: +relation alternative-to PT-20261210-07.
+- 2026-12-10: +relation alternative-to PT-20261210-01.
 - 2026-12-07: created from bulletin 2026-12-07 (#5).

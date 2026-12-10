@@ -8,6 +8,10 @@ One entry per day, newest first. Past entries are never edited.
 
 
 
+
+## 2026-12-10
+- NEW: PT-20261210-01 Training agent states to forecast branch-consistent future action sketches cuts dead-end entry; AG-20261210-02 Store removed tool outputs under typed pointers so compacted agents can reload them verbatim (variant); AG-20261210-03 Cost-aware RL plus evidence-checked chunk supervision teaches GUI agents when to look again; ENV-20261210-04 One executable rule spec certifies synthetic tasks and scores gated RL rollouts; ENV-20261210-05 Least privilege removes most of an evaluation cue's effect on agent test awareness; PT-20261210-06 Masking the few token-level KL terms that conflict with safety keeps on-policy distillation safe (variant); PT-20261210-07 Predicting ordered state changes of successful rollouts is a cheap auxiliary agent-RL loss; ENV-20261210-08 Gate readability on behavioural agreement and crash parity to keep decompilers faithful; AG-20261210-09 Skill lift comes mostly from naming the fix; procedure only speeds the first edit; AG-20261210-10 Solver evolution raises coverage while selection lags; execution evidence trains a cheap selector
+
 ## 2026-12-07
 - NEW: PT-20261207-01 Mask old tool outputs at the GRPO update, and skip the next response's loss; AG-20261207-02 Swapping coding-agent harnesses moves cost up to 5.1x with no detectable success gap; ENV-20261207-03 Anti-cheating judges or per-task rubrics keep terminal-agent hacking near base level; ENV-20261207-04 Train terminal agents on a small rotating pool of tasks the model sometimes solves; AG-20261207-05 Teach coding agents to forecast hidden test and render results, not the next observation; AG-20261207-06 Measure recursive self-improvement by editor advantage on a fixed target, not benchmark curves; AG-20261207-07 Small tool-using agents flag corrupted results as untrustworthy yet still act on them; PT-20261207-08 RLVR raises agent win rates, but better trajectories are only slightly more reliable; ENV-20261207-09 LLM repair loops rarely question a verifier that computes from the wrong column
 

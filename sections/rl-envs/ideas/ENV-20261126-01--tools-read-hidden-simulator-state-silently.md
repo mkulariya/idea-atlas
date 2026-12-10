@@ -13,7 +13,7 @@ scores: {novelty: 5, leverage: 4, evidence: 4, generality: 3, actionability: 5, 
 power: 84
 evidence: B
 first_seen: '2026-11-26'
-last_updated: '2026-12-04'
+last_updated: '2026-12-10'
 sources:
 - {arxiv: '2611.32765', title: 'EviCraft: Can Minecraft Agents Find What They Cannot See?', role: origin}
 related:
@@ -21,6 +21,7 @@ related:
 - {id: PT-20261126-05, rel: combines-with}
 - {id: ENV-20261203-06, rel: combines-with}
 - {id: ENV-20261204-08, rel: combines-with}
+- {id: ENV-20261210-05, rel: combines-with}
 superseded_by: null
 ---
 
@@ -112,6 +113,7 @@ Prior Minecraft agent work (Voyager-style skill libraries and semantic tool stac
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-10: +relation combines-with ENV-20261210-05.
 - 2026-12-04: +relation combines-with ENV-20261204-08.
 - 2026-12-03: +relation combines-with ENV-20261203-06.
 - 2026-11-26: +relation combines-with PT-20261126-05.

@@ -13,12 +13,13 @@ scores: {actionability: 5, evidence: 4, generality: 4, leverage: 4, novelty: 4, 
 power: 81
 evidence: B
 first_seen: '2026-11-23'
-last_updated: '2026-12-04'
+last_updated: '2026-12-10'
 sources:
 - {arxiv: '2611.27222', title: 'Bel: Step-Level Policy Improvement of Visual Agents Without Training', role: origin}
 related:
 - {id: PT-20261123-03, rel: alternative-to}
 - {id: PT-20261204-02, rel: alternative-to}
+- {id: AG-20261210-10, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -121,6 +122,7 @@ The precise difference is the input representation, not the scorer: render each 
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-10: +relation alternative-to AG-20261210-10.
 - 2026-12-04: +relation alternative-to PT-20261204-02.
 - 2026-11-23: +relation alternative-to PT-20261123-03.
 - 2026-11-23: created from bulletin 2026-11-23 (#1).
