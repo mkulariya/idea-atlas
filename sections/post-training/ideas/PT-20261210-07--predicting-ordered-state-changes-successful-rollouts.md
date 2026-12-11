@@ -13,13 +13,15 @@ scores: {novelty: 4, leverage: 4, evidence: 4, generality: 3, actionability: 3, 
 power: 74
 evidence: B
 first_seen: '2026-12-10'
-last_updated: '2026-12-10'
+last_updated: '2026-12-11'
 sources:
 - {arxiv: '2612.13675', title: 'OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents', role: origin}
 related:
 - {id: PT-20261210-01, rel: alternative-to}
 - {id: AG-20261207-05, rel: alternative-to}
 - {id: PT-20261123-03, rel: alternative-to}
+- {id: PT-20261211-03, rel: alternative-to}
+- {id: PT-20261211-08, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -121,4 +123,6 @@ Closest named prior work: PaW and related next-observation or world-model auxili
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-11: +relation alternative-to PT-20261211-08.
+- 2026-12-11: +relation alternative-to PT-20261211-03.
 - 2026-12-10: created from bulletin 2026-12-10 (#7).

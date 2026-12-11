@@ -13,11 +13,12 @@ scores: {novelty: 4, leverage: 3, evidence: 4, generality: 2, actionability: 4, 
 power: 68
 evidence: B
 first_seen: '2026-12-03'
-last_updated: '2026-12-03'
+last_updated: '2026-12-11'
 sources:
 - {arxiv: '2612.00577', title: Zero-Data On-Policy Self-Evolution of Large Language Models, role: origin}
 related:
 - {id: PT-20261123-05, rel: combines-with}
+- {id: PT-20261211-10, rel: has-variant}
 superseded_by: null
 ---
 
@@ -99,4 +100,5 @@ Closest prior work: OPSD (Zhao et al., 2026), which needs a problem and referenc
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-11: +relation has-variant PT-20261211-10.
 - 2026-12-03: created from bulletin 2026-12-03 (#1).

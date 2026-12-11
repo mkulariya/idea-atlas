@@ -13,10 +13,11 @@ scores: {novelty: 5, leverage: 4, evidence: 4, generality: 4, actionability: 4, 
 power: 85
 evidence: B
 first_seen: '2026-11-23'
-last_updated: '2026-11-23'
+last_updated: '2026-12-11'
 sources:
 - {arxiv: '2611.27046', title: 'Actions Speak Louder than Words: Stateful Privacy Sniffing of LLM Agents via Behavioral Covert Channels in Web Interactions', role: origin}
-related: []
+related:
+- {id: AG-20261211-09, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -115,4 +116,5 @@ What is new: an *active, stateful* attack that needs no privileged observer and 
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-11: +relation alternative-to AG-20261211-09.
 - 2026-11-23: created from bulletin 2026-11-23 (#2).

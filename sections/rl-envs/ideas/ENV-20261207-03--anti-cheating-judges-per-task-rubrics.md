@@ -13,7 +13,7 @@ scores: {novelty: 3, leverage: 4, evidence: 4, generality: 3, actionability: 4, 
 power: 71
 evidence: B
 first_seen: '2026-12-07'
-last_updated: '2026-12-10'
+last_updated: '2026-12-11'
 sources:
 - {arxiv: '2612.04874', title: 'TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute', role: origin}
 related:
@@ -21,6 +21,7 @@ related:
 - {id: PT-20261204-07, rel: builds-on}
 - {id: ENV-20261125-11, rel: combines-with}
 - {id: ENV-20261210-08, rel: alternative-to}
+- {id: ENV-20261211-01, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -92,5 +93,6 @@ Prior work builds hacking benchmarks (Hack-Verifiable TerminalBench, ImpossibleB
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-11: +relation alternative-to ENV-20261211-01.
 - 2026-12-10: +relation alternative-to ENV-20261210-08.
 - 2026-12-07: created from bulletin 2026-12-07 (#3).

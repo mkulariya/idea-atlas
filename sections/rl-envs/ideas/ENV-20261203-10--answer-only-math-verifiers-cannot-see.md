@@ -13,13 +13,14 @@ scores: {novelty: 4, leverage: 4, evidence: 3, generality: 3, actionability: 5, 
 power: 75
 evidence: C
 first_seen: '2026-12-03'
-last_updated: '2026-12-07'
+last_updated: '2026-12-11'
 sources:
 - {arxiv: '2612.00605', title: 'When the Question Changes the Grade: A Paired Benchmark and an Empirical Audit of Mathematical Answer Verifiers', role: origin}
 related:
 - {id: ENV-20261123-07, rel: alternative-to}
 - {id: ENV-20261203-06, rel: alternative-to}
 - {id: ENV-20261207-09, rel: alternative-to}
+- {id: ENV-20261211-01, rel: combines-with}
 superseded_by: null
 ---
 
@@ -89,5 +90,6 @@ Verifier benchmarks (VerifyBench by Yan et al., and xVerify) typically score agr
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-11: +relation combines-with ENV-20261211-01.
 - 2026-12-07: +relation alternative-to ENV-20261207-09.
 - 2026-12-03: created from bulletin 2026-12-03 (#10).

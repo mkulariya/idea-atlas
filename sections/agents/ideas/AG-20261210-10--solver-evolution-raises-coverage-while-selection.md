@@ -13,11 +13,12 @@ scores: {novelty: 4, leverage: 4, evidence: 4, generality: 3, actionability: 4, 
 power: 76
 evidence: B
 first_seen: '2026-12-10'
-last_updated: '2026-12-10'
+last_updated: '2026-12-11'
 sources:
 - {arxiv: '2612.12902', title: When Solver Progress Outruns Selection in Self-Evolving Agents, role: origin}
 related:
 - {id: AG-20261123-01, rel: alternative-to}
+- {id: AG-20261211-07, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -104,4 +105,5 @@ Named prior work: Weaver (aggregating weak verifiers; measures the generation-ve
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-11: +relation alternative-to AG-20261211-07.
 - 2026-12-10: created from bulletin 2026-12-10 (#10).

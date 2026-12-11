@@ -13,7 +13,7 @@ scores: {novelty: 2, leverage: 4, evidence: 3, generality: 4, actionability: 5, 
 power: 66
 evidence: C
 first_seen: '2026-11-23'
-last_updated: '2026-12-10'
+last_updated: '2026-12-11'
 sources:
 - {arxiv: '2611.27622', title: Benchmarks' Last Exam, role: origin}
 related:
@@ -22,6 +22,7 @@ related:
 - {id: ENV-20261207-03, rel: alternative-to}
 - {id: ENV-20261210-04, rel: alternative-to}
 - {id: ENV-20261210-08, rel: combines-with}
+- {id: ENV-20261211-01, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -112,6 +113,7 @@ Container isolation and hidden tests are established practice (SWE-bench-style g
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-11: +relation alternative-to ENV-20261211-01.
 - 2026-12-10: +relation combines-with ENV-20261210-08.
 - 2026-12-10: +relation alternative-to ENV-20261210-04.
 - 2026-12-07: +relation alternative-to ENV-20261207-03.
