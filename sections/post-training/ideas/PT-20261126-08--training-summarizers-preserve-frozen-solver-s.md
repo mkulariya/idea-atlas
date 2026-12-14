@@ -13,12 +13,13 @@ scores: {actionability: 4, evidence: 4, generality: 3, leverage: 4, novelty: 4, 
 power: 76
 evidence: B
 first_seen: '2026-11-26'
-last_updated: '2026-11-26'
+last_updated: '2026-12-14'
 sources:
 - {arxiv: '2611.31621', title: Self-Improving Long-Horizon Reasoning by Learning Summaries from Local Continuations, role: origin}
 related:
 - {id: PT-20261126-05, rel: alternative-to}
 - {id: AG-20261125-07, rel: alternative-to}
+- {id: AG-20261214-04, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -111,4 +112,5 @@ Closest prior work, named in the paper: InftyThink, the Markovian Thinker (Delet
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-14: +relation alternative-to AG-20261214-04.
 - 2026-11-26: created from bulletin 2026-11-26 (#8).

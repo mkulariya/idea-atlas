@@ -13,7 +13,7 @@ scores: {novelty: 4, leverage: 4, evidence: 4, generality: 4, actionability: 4, 
 power: 80
 evidence: B
 first_seen: '2026-11-27'
-last_updated: '2026-12-10'
+last_updated: '2026-12-14'
 sources:
 - {arxiv: '2611.34250', title: 'MedSkill-E$^{2}$: Evaluating and Evolving Skills for Medical Agents', role: origin}
 related:
@@ -21,6 +21,7 @@ related:
 - {id: AG-20261126-09, rel: alternative-to}
 - {id: ENV-20261127-01, rel: combines-with}
 - {id: AG-20261210-09, rel: combines-with}
+- {id: AG-20261214-02, rel: combines-with}
 superseded_by: null
 ---
 
@@ -104,5 +105,6 @@ Prior methods named by the authors: GEPA (prompt optimization from reflection) a
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-14: +relation combines-with AG-20261214-02.
 - 2026-12-10: +relation combines-with AG-20261210-09.
 - 2026-11-27: created from bulletin 2026-11-27 (#8).

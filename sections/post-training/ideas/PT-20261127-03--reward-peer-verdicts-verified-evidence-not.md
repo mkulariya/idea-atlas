@@ -13,11 +13,12 @@ scores: {novelty: 4, leverage: 3, evidence: 4, generality: 2, actionability: 4, 
 power: 69
 evidence: B
 first_seen: '2026-11-27'
-last_updated: '2026-12-04'
+last_updated: '2026-12-14'
 sources:
 - {arxiv: '2611.34215', title: 'PROVE: Mitigating Long-Horizon LLM Collusion with Reinforcement Learning from Verified Evidence', role: origin}
 related:
 - {id: PT-20261204-07, rel: alternative-to}
+- {id: ENV-20261214-07, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -107,5 +108,6 @@ The authors say earlier mitigations restrict memory or redesign incentives in th
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-14: +relation alternative-to ENV-20261214-07.
 - 2026-12-04: +relation alternative-to PT-20261204-07.
 - 2026-11-27: created from bulletin 2026-11-27 (#3).

@@ -13,13 +13,15 @@ scores: {actionability: 4, evidence: 4, generality: 2, leverage: 3, novelty: 3, 
 power: 63
 evidence: B
 first_seen: '2026-12-10'
-last_updated: '2026-12-10'
+last_updated: '2026-12-14'
 sources:
 - {arxiv: '2612.12725', title: 'What Makes an Agent Skill Effective?', role: origin}
 related:
 - {id: AG-20261204-10, rel: alternative-to}
 - {id: ENV-20261127-01, rel: combines-with}
 - {id: AG-20261127-08, rel: combines-with}
+- {id: AG-20261214-02, rel: alternative-to}
+- {id: AG-20261214-10, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -104,4 +106,6 @@ Named prior work: SkillsBench (87 tasks, 18 configurations, curated skills lift 
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-14: +relation alternative-to AG-20261214-10.
+- 2026-12-14: +relation alternative-to AG-20261214-02.
 - 2026-12-10: created from bulletin 2026-12-10 (#9).

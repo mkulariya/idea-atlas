@@ -13,11 +13,12 @@ scores: {novelty: 4, leverage: 4, evidence: 4, generality: 3, actionability: 4, 
 power: 76
 evidence: B
 first_seen: '2026-12-11'
-last_updated: '2026-12-11'
+last_updated: '2026-12-14'
 sources:
 - {arxiv: '2612.15367', title: 'CATCH: Counterfactual Assessment of Trajectory Context Handling for Long-Horizon Agents', role: origin}
 related:
 - {id: AG-20261127-11, rel: alternative-to}
+- {id: AG-20261214-03, rel: combines-with}
 superseded_by: null
 ---
 
@@ -100,4 +101,5 @@ Prior long-context evaluations the paper cites: LongBench, RULER, Lost in the Mi
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-14: +relation combines-with AG-20261214-03.
 - 2026-12-11: created from bulletin 2026-12-11 (#4).

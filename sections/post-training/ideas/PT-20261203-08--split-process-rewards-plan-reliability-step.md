@@ -13,11 +13,12 @@ scores: {novelty: 4, leverage: 3, evidence: 4, generality: 2, actionability: 3, 
 power: 66
 evidence: B
 first_seen: '2026-12-03'
-last_updated: '2026-12-03'
+last_updated: '2026-12-14'
 sources:
 - {arxiv: '2612.02167', title: 'Duet-PRM: Factorizing Plan Reliability and Step Correctness in Process Reward Models', role: origin}
 related:
 - {id: PT-20261123-03, rel: alternative-to}
+- {id: PT-20261214-09, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -99,4 +100,5 @@ Automated process supervision (Math-Shepherd-style rollout estimation of step va
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-14: +relation alternative-to PT-20261214-09.
 - 2026-12-03: created from bulletin 2026-12-03 (#8).
