@@ -13,7 +13,7 @@ scores: {novelty: 4, leverage: 4, evidence: 4, generality: 4, actionability: 5, 
 power: 82
 evidence: B
 first_seen: '2026-11-27'
-last_updated: '2026-12-10'
+last_updated: '2026-12-15'
 sources:
 - {arxiv: '2611.33943', title: 'What Does Skill Lift Actually Measure? A Source-Code-Level Audit and Noise-Aware Reanalysis of SkillsBench', role: origin}
 related:
@@ -21,6 +21,7 @@ related:
 - {id: ENV-20261127-02, rel: combines-with}
 - {id: AG-20261127-08, rel: combines-with}
 - {id: AG-20261210-09, rel: combines-with}
+- {id: AG-20261215-05, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -102,6 +103,7 @@ SkillsBench reported that curated skills help on average and hurt on some tasks,
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-15: +relation alternative-to AG-20261215-05.
 - 2026-12-10: +relation combines-with AG-20261210-09.
 - 2026-11-27: +relation combines-with AG-20261127-08.
 - 2026-11-27: +relation combines-with ENV-20261127-02.

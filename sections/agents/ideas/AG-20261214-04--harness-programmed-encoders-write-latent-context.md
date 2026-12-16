@@ -13,12 +13,13 @@ scores: {novelty: 5, leverage: 4, evidence: 4, generality: 3, actionability: 3, 
 power: 80
 evidence: B
 first_seen: '2026-12-14'
-last_updated: '2026-12-14'
+last_updated: '2026-12-15'
 sources:
 - {arxiv: '2612.15697', title: Harness/Model Co-Design at the Architectural Level via Programmable Latent Context, role: origin}
 related:
 - {id: PT-20261126-08, rel: alternative-to}
 - {id: AG-20261127-04, rel: alternative-to}
+- {id: AG-20261215-09, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -112,4 +113,5 @@ Closest prior work named by the authors: multimodal encoders and structured-data
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-15: +relation alternative-to AG-20261215-09.
 - 2026-12-14: created from bulletin 2026-12-14 (#4).

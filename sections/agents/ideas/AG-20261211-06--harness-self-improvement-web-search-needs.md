@@ -13,7 +13,7 @@ scores: {novelty: 4, leverage: 4, evidence: 4, generality: 3, actionability: 5, 
 power: 78
 evidence: B
 first_seen: '2026-12-11'
-last_updated: '2026-12-14'
+last_updated: '2026-12-15'
 sources:
 - {arxiv: '2612.15230', title: 'Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement', role: origin}
 related:
@@ -21,6 +21,7 @@ related:
 - {id: ENV-20261126-10, rel: alternative-to}
 - {id: AG-20261211-07, rel: combines-with}
 - {id: ENV-20261214-08, rel: alternative-to}
+- {id: AG-20261215-05, rel: combines-with}
 superseded_by: null
 ---
 
@@ -104,6 +105,7 @@ Earlier work the paper cites on self-improving agents includes ADAS, AFlow, STOP
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-15: +relation combines-with AG-20261215-05.
 - 2026-12-14: +relation alternative-to ENV-20261214-08.
 - 2026-12-11: +relation combines-with AG-20261211-07.
 - 2026-12-11: created from bulletin 2026-12-11 (#6).

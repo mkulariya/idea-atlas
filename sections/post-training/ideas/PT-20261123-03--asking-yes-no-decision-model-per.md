@@ -13,7 +13,7 @@ scores: {novelty: 4, leverage: 4, evidence: 4, generality: 3, actionability: 5, 
 power: 78
 evidence: B
 first_seen: '2026-11-23'
-last_updated: '2026-12-14'
+last_updated: '2026-12-15'
 sources:
 - {arxiv: '2611.27068', title: Decision Models Are General-Purpose Process Reward Models, role: origin}
 related:
@@ -26,6 +26,7 @@ related:
 - {id: PT-20261204-09, rel: alternative-to}
 - {id: PT-20261210-07, rel: alternative-to}
 - {id: PT-20261214-09, rel: alternative-to}
+- {id: PT-20261215-06, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -132,6 +133,7 @@ The precise difference: a zero-shot, label-free step score from a model that ret
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-15: +relation alternative-to PT-20261215-06.
 - 2026-12-14: +relation alternative-to PT-20261214-09.
 - 2026-12-10: +relation alternative-to PT-20261210-07.
 - 2026-12-04: +relation alternative-to PT-20261204-09.

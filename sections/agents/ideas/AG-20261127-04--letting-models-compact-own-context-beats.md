@@ -13,7 +13,7 @@ scores: {novelty: 3, leverage: 4, evidence: 4, generality: 3, actionability: 5, 
 power: 73
 evidence: B
 first_seen: '2026-11-27'
-last_updated: '2026-12-14'
+last_updated: '2026-12-15'
 sources:
 - {arxiv: '2611.34147', title: 'Letting Models Manage Their Own Context: Where We Stand', role: origin}
 related:
@@ -21,6 +21,7 @@ related:
 - {id: AG-20261123-09, rel: alternative-to}
 - {id: AG-20261210-02, rel: has-variant}
 - {id: AG-20261214-04, rel: alternative-to}
+- {id: AG-20261215-09, rel: has-variant}
 superseded_by: null
 ---
 
@@ -103,6 +104,7 @@ Compaction by the harness is the default in coding agents. Related work cited by
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-15: +relation has-variant AG-20261215-09.
 - 2026-12-14: +relation alternative-to AG-20261214-04.
 - 2026-12-10: +relation has-variant AG-20261210-02.
 - 2026-11-27: created from bulletin 2026-11-27 (#4).

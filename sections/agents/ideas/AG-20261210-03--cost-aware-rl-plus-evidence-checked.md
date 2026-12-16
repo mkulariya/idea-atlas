@@ -13,13 +13,14 @@ scores: {novelty: 4, leverage: 4, evidence: 4, generality: 3, actionability: 3, 
 power: 74
 evidence: B
 first_seen: '2026-12-10'
-last_updated: '2026-12-10'
+last_updated: '2026-12-15'
 sources:
 - {arxiv: '2612.12163', title: 'When to Look Again: Learning Observation Boundaries for Efficient Computer-Use Agents', role: origin}
 related:
 - {id: AG-20261126-07, rel: alternative-to}
 - {id: PT-20261210-01, rel: combines-with}
 - {id: AG-20261210-02, rel: combines-with}
+- {id: PT-20261215-07, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -118,4 +119,5 @@ Named prior work: OSWorld-Human (annotates groupable human actions to measure ef
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-15: +relation alternative-to PT-20261215-07.
 - 2026-12-10: created from bulletin 2026-12-10 (#3).

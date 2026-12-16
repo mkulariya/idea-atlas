@@ -13,12 +13,13 @@ scores: {novelty: 4, leverage: 3, evidence: 4, generality: 2, actionability: 3, 
 power: 66
 evidence: B
 first_seen: '2026-12-14'
-last_updated: '2026-12-14'
+last_updated: '2026-12-15'
 sources:
 - {arxiv: '2612.16666', title: 'Let the Weak Judge: Annotation-Free Process Rewards for Multimodal E-commerce Relevance', role: origin}
 related:
 - {id: PT-20261123-03, rel: alternative-to}
 - {id: PT-20261203-08, rel: alternative-to}
+- {id: PT-20261215-10, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -114,4 +115,5 @@ Closest prior work in the paper: step-annotated PRMs, progress-based rewards und
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-15: +relation alternative-to PT-20261215-10.
 - 2026-12-14: created from bulletin 2026-12-14 (#9).

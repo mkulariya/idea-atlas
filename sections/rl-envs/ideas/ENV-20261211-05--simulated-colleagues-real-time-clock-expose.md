@@ -13,10 +13,11 @@ scores: {novelty: 4, leverage: 4, evidence: 3, generality: 3, actionability: 4, 
 power: 73
 evidence: C
 first_seen: '2026-12-11'
-last_updated: '2026-12-11'
+last_updated: '2026-12-15'
 sources:
 - {arxiv: '2612.15271', title: 'Cooperation Bench: Tools Are Easy, People Are Hard', role: origin}
-related: []
+related:
+- {id: AG-20261215-03, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -94,4 +95,5 @@ The paper contrasts itself with benchmarks that grade tool handling alone. What 
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-15: +relation alternative-to AG-20261215-03.
 - 2026-12-11: created from bulletin 2026-12-11 (#5).

@@ -13,12 +13,13 @@ scores: {novelty: 4, leverage: 4, evidence: 4, generality: 3, actionability: 3, 
 power: 74
 evidence: B
 first_seen: '2026-12-11'
-last_updated: '2026-12-11'
+last_updated: '2026-12-15'
 sources:
 - {arxiv: '2612.15347', title: 'EvoHint: Evolving Agent Harnesses through a Learnable Hint Generator', role: origin}
 related:
 - {id: PT-20261203-01, rel: variant-of}
 - {id: PT-20261211-08, rel: alternative-to}
+- {id: PT-20261215-06, rel: has-variant}
 superseded_by: null
 ---
 
@@ -103,4 +104,5 @@ The difference is a *separate* hint generator trained by RL on hint-conditioned 
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-15: +relation has-variant PT-20261215-06.
 - 2026-12-11: created from bulletin 2026-12-11 (#10).
