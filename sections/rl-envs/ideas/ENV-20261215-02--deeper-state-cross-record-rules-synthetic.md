@@ -13,11 +13,12 @@ scores: {novelty: 4, leverage: 4, evidence: 4, generality: 4, actionability: 4, 
 power: 79
 evidence: B
 first_seen: '2026-12-15'
-last_updated: '2026-12-15'
+last_updated: '2026-12-17'
 sources:
 - {arxiv: '2612.17495', title: 'MetaEnv: Scaling World Complexity in Tool Environment Synthesis', role: origin}
 related:
 - {id: ENV-20261215-04, rel: alternative-to}
+- {id: ENV-20261217-09, rel: has-variant}
 superseded_by: null
 ---
 
@@ -97,5 +98,6 @@ Connections: pairs naturally with idea 4 (ToolVisor), since realistic rule-heavy
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-17: +relation has-variant ENV-20261217-09.
 - 2026-12-15: +relation alternative-to ENV-20261215-04.
 - 2026-12-15: created from bulletin 2026-12-15 (#2).

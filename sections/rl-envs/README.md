@@ -10,18 +10,20 @@ _Last revised: not yet. The agent rewrites this paragraph (at most 250 words, da
 Generated from the idea files; highest power first.
 
 <!-- BEGIN:GENERATED -->
-_27 ideas filed here, 2 cross-listed from other sections._
+_29 ideas filed here, 2 cross-listed from other sections._
 
 ### env-construction
 _Designing and building environments; procedural and synthetic task generation; scaling the number and diversity of environments._
 
 - [ENV-20261126-01](ideas/ENV-20261126-01--tools-read-hidden-simulator-state-silently.md) **Tools that read hidden simulator state silently solve the search benchmarks claim to test** — If a tool can read simulator state the agent never perceived, benchmarks measure the tool author's shortcut: enforcing evidence closure cuts mid-sized Minecraft agents' diamond rate from 76%–94% to 32%–40%. · emerging · 84 · 2026-12-10
 - [ENV-20261127-02](ideas/ENV-20261127-02--planted-proof-depth-overstates-what-logic.md) **Planted proof depth overstates what logic problems require; certify the mandatory steps** — A checker can compute how many proof steps every solution must take; on FLD×2, problems labelled depth 5 need about two mandatory steps, so planted-depth labels overstate difficulty. · emerging · 82 · 2026-11-27
-- [ENV-20261215-02](ideas/ENV-20261215-02--deeper-state-cross-record-rules-synthetic.md) **Deeper state and cross-record rules in synthetic tool worlds train stronger tool agents** — A meta-agent infers a service's hidden state and cross-record rules, then designs per-service builder pipelines, producing synthetic tool environments whose trained agents must inspect state and transfer better to real benchmarks. · emerging · 79 · 2026-12-15
+- [ENV-20261215-02](ideas/ENV-20261215-02--deeper-state-cross-record-rules-synthetic.md) **Deeper state and cross-record rules in synthetic tool worlds train stronger tool agents** — A meta-agent infers a service's hidden state and cross-record rules, then designs per-service builder pipelines, producing synthetic tool environments whose trained agents must inspect state and transfer better to real benchmarks. · emerging · 79 · 2026-12-17
 - [ENV-20261214-06](ideas/ENV-20261214-06--chain-tasks-so-each-deliverable-seeds.md) **Chain tasks so each deliverable seeds the next, scored against a rising frontier bar** — Chaining environment tasks so one deliverable (a checkpoint) is the next task's initial state, scored continuously from baseline to an expert frontier bar, tests whether agent mistakes compound across a research loop. · emerging · 78 · 2026-12-14
 - [ENV-20261203-06](ideas/ENV-20261203-06--lock-route-deliverable-before-phrasing-browser.md) **Lock the route and deliverable before phrasing browser tasks, and grade the trajectory** — Locking a cross-site route, deliverable and trajectory-checkable steps before any wording makes browser tasks gradable, and answer-only grading overstates frontier success by 18 to 33 points. · emerging · 77 · 2026-12-04
-- [ENV-20261204-08](ideas/ENV-20261204-08--tool-selection-errors-track-missing-documentation.md) **Tool selection errors track missing documentation, and doc repair needs record-revealing tools** — With synthetic tools whose docs hide known constraints, frontier models select tools about as well as a heuristic using only disclosed information, so most residual errors come from missing documentation, not capability. · emerging · 77 · 2026-12-04
+- [ENV-20261204-08](ideas/ENV-20261204-08--tool-selection-errors-track-missing-documentation.md) **Tool selection errors track missing documentation, and doc repair needs record-revealing tools** — With synthetic tools whose docs hide known constraints, frontier models select tools about as well as a heuristic using only disclosed information, so most residual errors come from missing documentation, not capability. · emerging · 77 · 2026-12-17
 - [ENV-20261204-03](ideas/ENV-20261204-03--turning-programmatic-benchmarks-gui-workbenches-exposes.md) **Turning programmatic benchmarks into GUI workbenches exposes a 56.17% to 9.17% API-to-screen completion drop.** — Generate screenshot workbenches from an API benchmark's schemas while keeping its tasks and graders, giving a paired interface comparison in which DeepSeek's full completion falls from 56.17% to 9.17%. · emerging · 73 · 2026-12-04
+- [ENV-20261217-09](ideas/ENV-20261217-09--rebuild-closed-enterprise-app-manual-executable.md) **Rebuild a closed enterprise app from its manual as an executable training environment** — Reading a closed app's manual, EES graphs workflows to API calls, compiles a mock app with seeded data, trains an agent in it and retrieves the graph at inference: 0.31 to 0.47 execution accuracy. · emerging · 72 · 2026-12-17
+- [ENV-20261217-06](ideas/ENV-20261217-06--replay-agent-s-failures-inside-existing.md) **Replay an agent's failures inside existing tasks, keep the verifier, and train on them** — TraceGym distils an agent's logged terminal failures into reusable failure contracts, reinstates each misleading situation inside an existing verified task, and trains with GRPO on the unchanged verifier. · emerging · 71 · 2026-12-17
 
 ### verifiers-rewards
 _Verifiers and reward functions (unit tests, programmatic checkers, rubrics, LLM-judge rewards inside environments)._
@@ -66,7 +68,7 @@ _Task suites and benchmarks that double as training environments._
 ### env-infrastructure
 _Sandboxes, rollout servers, asynchronous and large-scale rollout systems._
 
-- [ENV-20261215-04](ideas/ENV-20261215-04--overlaying-writes-live-reads-lets-agents.md) **Overlaying writes on live reads lets agents train and search with real tools safely** — A proxy keeps an agent's tool writes in a session-private log and merges them into live read responses, so rollouts can call real write tools without side effects. · emerging · 80 · 2026-12-15
+- [ENV-20261215-04](ideas/ENV-20261215-04--overlaying-writes-live-reads-lets-agents.md) **Overlaying writes on live reads lets agents train and search with real tools safely** — A proxy keeps an agent's tool writes in a session-private log and merges them into live read responses, so rollouts can call real write tools without side effects. · emerging · 80 · 2026-12-17
 
 ### multi-agent-self-play
 _Multi-agent, competitive and self-play environments._

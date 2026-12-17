@@ -13,11 +13,12 @@ scores: {novelty: 4, leverage: 4, evidence: 4, generality: 4, actionability: 4, 
 power: 80
 evidence: B
 first_seen: '2026-12-15'
-last_updated: '2026-12-15'
+last_updated: '2026-12-17'
 sources:
 - {arxiv: '2612.17637', title: 'ToolVisor: Interface Virtualization for Speculative Tool Execution by AI Agents', role: origin}
 related:
 - {id: ENV-20261215-02, rel: alternative-to}
+- {id: ENV-20261217-09, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -110,4 +111,5 @@ Connections: it is the safe-execution layer for idea 2's rule-rich environments,
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-17: +relation alternative-to ENV-20261217-09.
 - 2026-12-15: created from bulletin 2026-12-15 (#4).

@@ -13,12 +13,13 @@ scores: {novelty: 4, leverage: 4, evidence: 4, generality: 4, actionability: 5, 
 power: 82
 evidence: B
 first_seen: '2026-12-03'
-last_updated: '2026-12-11'
+last_updated: '2026-12-17'
 sources:
 - {arxiv: '2612.00347', title: Implementation Matters in Monitorability Evaluations, role: origin}
 related:
 - {id: ENV-20261123-07, rel: combines-with}
 - {id: AG-20261211-02, rel: alternative-to}
+- {id: AG-20261217-01, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -98,5 +99,6 @@ Prior monitorability work (the paper cites evaluations such as APPS-backdoor, bi
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-17: +relation alternative-to AG-20261217-01.
 - 2026-12-11: +relation alternative-to AG-20261211-02.
 - 2026-12-03: created from bulletin 2026-12-03 (#3).

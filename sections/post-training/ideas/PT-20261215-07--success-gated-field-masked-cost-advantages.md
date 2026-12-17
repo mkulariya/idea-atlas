@@ -13,7 +13,7 @@ scores: {novelty: 4, leverage: 4, evidence: 4, generality: 3, actionability: 4, 
 power: 76
 evidence: B
 first_seen: '2026-12-15'
-last_updated: '2026-12-15'
+last_updated: '2026-12-17'
 sources:
 - {arxiv: '2612.18158', title: 'ActiViM: From Visual Compression to Active Memory for Long-Horizon Agents', role: origin}
 related:
@@ -21,6 +21,7 @@ related:
 - {id: PT-20261126-08, rel: alternative-to}
 - {id: PT-20261215-06, rel: combines-with}
 - {id: AG-20261215-09, rel: combines-with}
+- {id: PT-20261217-04, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -115,5 +116,6 @@ Connections: a close cousin of idea 6 (VEL), which also uses a second signal on 
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-17: +relation alternative-to PT-20261217-04.
 - 2026-12-15: +relation combines-with AG-20261215-09.
 - 2026-12-15: created from bulletin 2026-12-15 (#7).

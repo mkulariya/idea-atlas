@@ -12,6 +12,10 @@ One entry per day, newest first. Past entries are never edited.
 
 
 
+
+## 2026-12-17
+- NEW: AG-20261217-01 Making a model rely on its chain of thought does not make it monitorable; AG-20261217-02 Let the agent explore freely, but report only what an independent holdout audit confirms; PT-20261217-03 Self-derived step-credit signals barely track whether a reasoning step actually helps; PT-20261217-04 Branch continuations at compaction boundaries to split history and suffix credit; PT-20261217-05 Hidden-state geometry before each tool call can reweight turn advantages without step labels; ENV-20261217-06 Replay an agent's failures inside existing tasks, keep the verifier, and train on them; AG-20261217-07 Choose tools as an executable, least-privilege closure, not a top-k relevance list; AG-20261217-08 A relevant memory can still hurt: predict its harm before injecting it; ENV-20261217-09 Rebuild a closed enterprise app from its manual as an executable training environment (variant)
+
 ## 2026-12-15
 - NEW: AG-20261215-01 Tool chains that look complete make agents claim success; naming remaining steps stops it; ENV-20261215-02 Deeper state and cross-record rules in synthetic tool worlds train stronger tool agents; AG-20261215-03 A dedicated escalation tool more than halves silent finishes past planted problems; ENV-20261215-04 Overlaying writes on live reads lets agents train and search with real tools safely; AG-20261215-05 Reusing a benchmark to pick models inflates its score at one bit per round; PT-20261215-06 Rewarding lessons by the next attempt's verified progress teaches agents to learn from failure (variant); PT-20261215-07 Success-gated, field-masked cost advantages teach memory agents to save tokens without losing accuracy; AG-20261215-08 Agents crossing CLI and MCP must carry spent quota and data labels, not histories; AG-20261215-09 Agent-chosen archiving with image recall cuts long-horizon token use (variant); PT-20261215-10 Gating a process reward on a closed diagnose-act-execute loop improves RL-trained prompt optimizers
 

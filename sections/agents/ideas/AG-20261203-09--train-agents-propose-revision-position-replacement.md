@@ -13,10 +13,11 @@ scores: {novelty: 4, leverage: 4, evidence: 4, generality: 3, actionability: 3, 
 power: 74
 evidence: B
 first_seen: '2026-12-03'
-last_updated: '2026-12-03'
+last_updated: '2026-12-17'
 sources:
 - {arxiv: '2612.01870', title: 'ReBranch: Self-Evolving Agents through Retrospective Branching', role: origin}
-related: []
+related:
+- {id: ENV-20261217-06, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -90,4 +91,5 @@ Reflexion-style reflection and memory methods (Shinn et al., 2023; Mem0; ExpeL) 
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-17: +relation alternative-to ENV-20261217-06.
 - 2026-12-03: created from bulletin 2026-12-03 (#9).

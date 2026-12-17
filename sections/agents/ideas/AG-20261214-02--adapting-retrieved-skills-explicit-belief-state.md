@@ -13,13 +13,14 @@ scores: {novelty: 4, leverage: 3, evidence: 4, generality: 3, actionability: 5, 
 power: 73
 evidence: B
 first_seen: '2026-12-14'
-last_updated: '2026-12-14'
+last_updated: '2026-12-17'
 sources:
 - {arxiv: '2612.16400', title: 'B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents', role: origin}
 related:
 - {id: AG-20261127-08, rel: combines-with}
 - {id: AG-20261210-09, rel: alternative-to}
 - {id: AG-20261214-03, rel: combines-with}
+- {id: AG-20261217-08, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -120,5 +121,6 @@ Closest prior work in the paper: ExpRAG (insert retrieved skills directly), ReMe
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-17: +relation alternative-to AG-20261217-08.
 - 2026-12-14: +relation combines-with AG-20261214-03.
 - 2026-12-14: created from bulletin 2026-12-14 (#2).
