@@ -13,13 +13,14 @@ scores: {novelty: 4, leverage: 4, evidence: 4, generality: 4, actionability: 5, 
 power: 82
 evidence: B
 first_seen: '2026-12-11'
-last_updated: '2026-12-17'
+last_updated: '2026-12-18'
 sources:
 - {arxiv: '2612.14846', title: 'Monitorability Is Not Portability: Directed Evidence for Runtime Monitor Reuse', role: origin}
 related:
 - {id: AG-20261203-03, rel: alternative-to}
 - {id: AG-20261125-04, rel: combines-with}
 - {id: AG-20261217-01, rel: alternative-to}
+- {id: AG-20261218-04, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -95,5 +96,6 @@ Earlier work the paper cites shows that partial trajectories can support early f
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-18: +relation alternative-to AG-20261218-04.
 - 2026-12-17: +relation alternative-to AG-20261217-01.
 - 2026-12-11: created from bulletin 2026-12-11 (#2).

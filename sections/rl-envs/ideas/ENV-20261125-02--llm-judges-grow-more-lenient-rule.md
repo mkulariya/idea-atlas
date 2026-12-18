@@ -13,12 +13,13 @@ scores: {novelty: 4, leverage: 4, evidence: 4, generality: 4, actionability: 5, 
 power: 82
 evidence: B
 first_seen: '2026-11-25'
-last_updated: '2026-12-04'
+last_updated: '2026-12-18'
 sources:
 - {arxiv: '2611.29975', title: Aligning Judge Models to Be Logically Consistent Multi-Rule Interpreters, role: origin}
 related:
 - {id: ENV-20261123-07, rel: alternative-to}
 - {id: PT-20261204-07, rel: combines-with}
+- {id: ENV-20261218-01, rel: combines-with}
 superseded_by: null
 ---
 
@@ -105,5 +106,6 @@ Connections: this is the judge-side counterpart of idea 11, where an RL reward i
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-18: +relation combines-with ENV-20261218-01.
 - 2026-12-04: +relation combines-with PT-20261204-07.
 - 2026-11-25: created from bulletin 2026-11-25 (#2).

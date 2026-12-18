@@ -13,10 +13,11 @@ scores: {novelty: 3, leverage: 4, evidence: 5, generality: 4, actionability: 5, 
 power: 81
 evidence: A
 first_seen: '2026-12-17'
-last_updated: '2026-12-17'
+last_updated: '2026-12-18'
 sources:
 - {arxiv: '2612.23740', title: Controlling False Discoveries via Auditing Scientific Agents, role: origin}
-related: []
+related:
+- {id: AG-20261218-11, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -103,4 +104,5 @@ The closest prior work is agents that gate claims with statistical tests inside 
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-18: +relation alternative-to AG-20261218-11.
 - 2026-12-17: created from bulletin 2026-12-17 (#2).

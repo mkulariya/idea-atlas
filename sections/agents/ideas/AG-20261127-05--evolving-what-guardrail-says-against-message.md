@@ -13,10 +13,11 @@ scores: {actionability: 4, evidence: 4, generality: 4, leverage: 4, novelty: 4, 
 power: 80
 evidence: B
 first_seen: '2026-11-27'
-last_updated: '2026-11-27'
+last_updated: '2026-12-18'
 sources:
 - {arxiv: '2611.33879', title: 'FORK: Co-Evolving Safe Disclosure and Decision Skills Against Attackers Who Read Every Refusal', role: origin}
-related: []
+related:
+- {id: ENV-20261218-03, rel: combines-with}
 superseded_by: null
 ---
 
@@ -95,4 +96,5 @@ Silent guardrails (fixed refusals) and explanatory guardrails (rejection-specifi
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-18: +relation combines-with ENV-20261218-03.
 - 2026-11-27: created from bulletin 2026-11-27 (#5).

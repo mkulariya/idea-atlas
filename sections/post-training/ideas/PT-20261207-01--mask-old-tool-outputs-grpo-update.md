@@ -13,12 +13,13 @@ scores: {novelty: 4, leverage: 4, evidence: 4, generality: 3, actionability: 5, 
 power: 78
 evidence: B
 first_seen: '2026-12-07'
-last_updated: '2026-12-07'
+last_updated: '2026-12-18'
 sources:
 - {arxiv: '2612.05497', title: 'VeilGRPO: Observation-Masked GRPO for Robust Multi-Turn LLM Agents', role: origin}
 related:
 - {id: AG-20261123-06, rel: alternative-to}
 - {id: PT-20261204-09, rel: combines-with}
+- {id: PT-20261218-07, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -111,4 +112,5 @@ Closest prior work is ordinary GRPO for agents (the paper cites search-agent and
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-18: +relation alternative-to PT-20261218-07.
 - 2026-12-07: created from bulletin 2026-12-07 (#1).

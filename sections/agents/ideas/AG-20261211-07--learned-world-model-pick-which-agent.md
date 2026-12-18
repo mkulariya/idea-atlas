@@ -13,12 +13,13 @@ scores: {novelty: 4, leverage: 4, evidence: 4, generality: 3, actionability: 4, 
 power: 76
 evidence: B
 first_seen: '2026-12-11'
-last_updated: '2026-12-11'
+last_updated: '2026-12-18'
 sources:
 - {arxiv: '2612.15249', title: 'HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses', role: origin}
 related:
 - {id: AG-20261210-10, rel: alternative-to}
 - {id: AG-20261211-06, rel: combines-with}
+- {id: AG-20261218-09, rel: combines-with}
 superseded_by: null
 ---
 
@@ -104,4 +105,5 @@ Execution-driven harness RSI (the paper cites Lee et al. and Zhang et al., 2026)
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-18: +relation combines-with AG-20261218-09.
 - 2026-12-11: created from bulletin 2026-12-11 (#7).
