@@ -13,11 +13,12 @@ scores: {novelty: 3, leverage: 4, evidence: 4, generality: 3, actionability: 4, 
 power: 72
 evidence: B
 first_seen: '2026-12-18'
-last_updated: '2026-12-18'
+last_updated: '2026-12-24'
 sources:
 - {arxiv: '2612.25399', title: 'Grounding Beats Evolution: An Ablation Study of Literature-Grounded LLM Agents for Alpha Factor Research', role: origin}
 related:
 - {id: AG-20261217-02, rel: alternative-to}
+- {id: AG-20261224-04, rel: combines-with}
 superseded_by: null
 ---
 
@@ -74,4 +75,5 @@ Prior LLM-evolutionary discovery systems (FunSearch, AlphaEvolve, Alpha-GPT, Alp
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-24: +relation combines-with AG-20261224-04.
 - 2026-12-18: created from bulletin 2026-12-18 (#11).

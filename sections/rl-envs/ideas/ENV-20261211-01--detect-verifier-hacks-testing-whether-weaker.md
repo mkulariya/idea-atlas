@@ -13,13 +13,14 @@ scores: {novelty: 4, leverage: 4, evidence: 4, generality: 3, actionability: 5, 
 power: 79
 evidence: B
 first_seen: '2026-12-11'
-last_updated: '2026-12-11'
+last_updated: '2026-12-24'
 sources:
 - {arxiv: '2612.15466', title: 'Proof or Hack? Hacks are Contagious, Intelligence is Less So', role: origin}
 related:
 - {id: ENV-20261123-10, rel: alternative-to}
 - {id: ENV-20261207-03, rel: alternative-to}
 - {id: ENV-20261203-10, rel: combines-with}
+- {id: ENV-20261224-07, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -98,4 +99,5 @@ Prior approaches the paper cites use LLM evaluators on outputs or chains of thou
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-24: +relation alternative-to ENV-20261224-07.
 - 2026-12-11: created from bulletin 2026-12-11 (#1).

@@ -13,10 +13,11 @@ scores: {novelty: 4, leverage: 4, evidence: 4, generality: 3, actionability: 4, 
 power: 77
 evidence: B
 first_seen: '2026-12-17'
-last_updated: '2026-12-17'
+last_updated: '2026-12-24'
 sources:
 - {arxiv: '2612.23691', title: 'CA-VAL: Can Language Models Themselves Provide Reliable Step-Level Credit Assignment Signals?', role: origin}
-related: []
+related:
+- {id: PT-20261224-01, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -103,4 +104,5 @@ The paper names prior self-derived credit methods it evaluates: entropy-based to
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-24: +relation alternative-to PT-20261224-01.
 - 2026-12-17: created from bulletin 2026-12-17 (#3).

@@ -13,12 +13,13 @@ scores: {novelty: 3, leverage: 4, evidence: 4, generality: 4, actionability: 5, 
 power: 76
 evidence: B
 first_seen: '2026-12-15'
-last_updated: '2026-12-15'
+last_updated: '2026-12-24'
 sources:
 - {arxiv: '2612.18423', title: 'Illusion of Progress: How a Single Bit of Feedback Can Overfit a Fixed Benchmark', role: origin}
 related:
 - {id: ENV-20261127-01, rel: alternative-to}
 - {id: AG-20261211-06, rel: combines-with}
+- {id: ENV-20261224-02, rel: has-variant}
 superseded_by: null
 ---
 
@@ -104,4 +105,5 @@ Connections: relates to idea 1 (a local success signal read as global success) a
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-24: +relation has-variant ENV-20261224-02.
 - 2026-12-15: created from bulletin 2026-12-15 (#5).

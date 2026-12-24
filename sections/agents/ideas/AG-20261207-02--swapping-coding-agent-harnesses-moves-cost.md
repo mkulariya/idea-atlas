@@ -13,13 +13,14 @@ scores: {novelty: 3, leverage: 4, evidence: 4, generality: 3, actionability: 4, 
 power: 71
 evidence: B
 first_seen: '2026-12-07'
-last_updated: '2026-12-18'
+last_updated: '2026-12-24'
 sources:
 - {arxiv: '2612.05657', title: 'HarnessTax: How Much Does the Harness Matter for Coding Agents?', role: origin}
 related:
 - {id: AG-20261126-02, rel: combines-with}
 - {id: AG-20261123-06, rel: combines-with}
 - {id: AG-20261218-02, rel: combines-with}
+- {id: AG-20261224-04, rel: combines-with}
 superseded_by: null
 ---
 
@@ -100,5 +101,6 @@ Prior harness work is mostly benchmark leaderboards that fold the harness and mo
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-24: +relation combines-with AG-20261224-04.
 - 2026-12-18: +relation combines-with AG-20261218-02.
 - 2026-12-07: created from bulletin 2026-12-07 (#2).

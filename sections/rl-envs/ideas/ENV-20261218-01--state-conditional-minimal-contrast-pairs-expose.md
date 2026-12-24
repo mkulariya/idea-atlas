@@ -13,13 +13,14 @@ scores: {novelty: 4, leverage: 4, evidence: 4, generality: 4, actionability: 5, 
 power: 82
 evidence: B
 first_seen: '2026-12-18'
-last_updated: '2026-12-18'
+last_updated: '2026-12-24'
 sources:
 - {arxiv: '2612.25888', title: 'C-Bench: State-Conditional Rubric Compliance for Agent Trajectory Auditing', role: origin}
 related:
 - {id: ENV-20261203-10, rel: alternative-to}
 - {id: ENV-20261125-02, rel: combines-with}
 - {id: PT-20261218-05, rel: alternative-to}
+- {id: PT-20261224-01, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -80,5 +81,6 @@ Prior trajectory and rubric benchmarks (WebJudge, Universal Verifier, process-re
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-24: +relation alternative-to PT-20261224-01.
 - 2026-12-18: +relation alternative-to PT-20261218-05.
 - 2026-12-18: created from bulletin 2026-12-18 (#1).

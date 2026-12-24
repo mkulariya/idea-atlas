@@ -13,13 +13,14 @@ scores: {novelty: 4, leverage: 4, evidence: 4, generality: 3, actionability: 5, 
 power: 78
 evidence: B
 first_seen: '2026-12-18'
-last_updated: '2026-12-18'
+last_updated: '2026-12-24'
 sources:
 - {arxiv: '2612.25282', title: 'RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams', role: origin}
 related:
 - {id: AG-20261211-06, rel: alternative-to}
 - {id: AG-20261204-10, rel: alternative-to}
 - {id: AG-20261218-09, rel: combines-with}
+- {id: ENV-20261224-07, rel: combines-with}
 superseded_by: null
 ---
 
@@ -76,4 +77,5 @@ Prior RSI frameworks (GEPA, ACE, RRSI, Meta-Harness, DREAM-RSI) optimize against
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-24: +relation combines-with ENV-20261224-07.
 - 2026-12-18: created from bulletin 2026-12-18 (#10).
