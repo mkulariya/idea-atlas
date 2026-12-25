@@ -13,12 +13,13 @@ scores: {actionability: 4, evidence: 5, generality: 3, leverage: 4, novelty: 3, 
 power: 76
 evidence: A
 first_seen: '2026-12-04'
-last_updated: '2026-12-04'
+last_updated: '2026-12-25'
 sources:
 - {arxiv: '2612.04274', title: 'What Survives Preregistered Testing in Multi-Agent Handoffs?', role: origin}
 related:
 - {id: AG-20261126-02, rel: alternative-to}
 - {id: AG-20261126-09, rel: combines-with}
+- {id: AG-20261225-12, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -119,4 +120,5 @@ Concurrent work (cited by the authors) shows requirements get lost at agent boun
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-25: +relation alternative-to AG-20261225-12.
 - 2026-12-04: created from bulletin 2026-12-04 (#1).

@@ -13,7 +13,7 @@ scores: {novelty: 4, leverage: 4, evidence: 4, generality: 3, actionability: 3, 
 power: 75
 evidence: B
 first_seen: '2026-11-26'
-last_updated: '2026-12-11'
+last_updated: '2026-12-25'
 sources:
 - {arxiv: '2611.32884', title: 'Lazy Agents Answer Against Their Own Beliefs: Reinforcement Learning with Verifiable Beliefs Teaches Them to Act on What They Believe', role: origin}
 related:
@@ -23,6 +23,7 @@ related:
 - {id: PT-20261126-08, rel: alternative-to}
 - {id: PT-20261204-09, rel: alternative-to}
 - {id: PT-20261211-03, rel: alternative-to}
+- {id: PT-20261225-10, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -115,6 +116,7 @@ Prior work passes simulator privileged information to a teacher or a critic (asy
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-25: +relation alternative-to PT-20261225-10.
 - 2026-12-11: +relation alternative-to PT-20261211-03.
 - 2026-12-04: +relation alternative-to PT-20261204-09.
 - 2026-11-26: +relation alternative-to PT-20261126-08.

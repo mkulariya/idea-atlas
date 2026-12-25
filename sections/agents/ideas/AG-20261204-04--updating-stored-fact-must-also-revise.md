@@ -13,11 +13,12 @@ scores: {novelty: 4, leverage: 4, evidence: 3, generality: 4, actionability: 5, 
 power: 78
 evidence: C
 first_seen: '2026-12-04'
-last_updated: '2026-12-04'
+last_updated: '2026-12-25'
 sources:
 - {arxiv: '2612.03740', title: 'DUNE: Keeping Derived Memories Consistent with Changing Facts', role: origin}
 related:
 - {id: AG-20261127-11, rel: combines-with}
+- {id: AG-20261225-07, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -107,4 +108,5 @@ Closest prior work: A-MEM and MemoryBank (memory evolution and revision of linke
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-25: +relation alternative-to AG-20261225-07.
 - 2026-12-04: created from bulletin 2026-12-04 (#4).

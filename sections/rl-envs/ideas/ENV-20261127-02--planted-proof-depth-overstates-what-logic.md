@@ -13,11 +13,12 @@ scores: {novelty: 4, leverage: 4, evidence: 4, generality: 4, actionability: 5, 
 power: 82
 evidence: B
 first_seen: '2026-11-27'
-last_updated: '2026-11-27'
+last_updated: '2026-12-25'
 sources:
 - {arxiv: '2611.33303', title: 'Certify What You Plant: Shortcut-Free Proof Depth in Logical Reasoning Data', role: origin}
 related:
 - {id: ENV-20261127-01, rel: combines-with}
+- {id: ENV-20261225-11, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -101,4 +102,5 @@ Prior generators (ProofWriter, FLD×2, ProverQA-style pipelines) set difficulty 
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-25: +relation alternative-to ENV-20261225-11.
 - 2026-11-27: created from bulletin 2026-11-27 (#2).
