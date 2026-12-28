@@ -13,7 +13,7 @@ scores: {novelty: 4, leverage: 4, evidence: 4, generality: 3, actionability: 5, 
 power: 79
 evidence: B
 first_seen: '2026-11-23'
-last_updated: '2026-12-07'
+last_updated: '2026-12-28'
 sources:
 - {arxiv: '2611.27116', title: 'CoEvoBench: Can LLMs Drive Recursive Co-Evolution of Agentic Systems?', role: origin}
 - {arxiv: '2611.31427', title: 'Learning What vs. Learning How: Decomposing Task and Interface Competence in Agentic Training', role: replicates}
@@ -22,6 +22,7 @@ related:
 - {id: PT-20261126-03, rel: extended-by}
 - {id: PT-20261207-01, rel: alternative-to}
 - {id: AG-20261207-02, rel: combines-with}
+- {id: AG-20261228-09, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -116,6 +117,7 @@ New: a benchmark where one agent controls *both* levers under a shared budget, a
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-28: +relation alternative-to AG-20261228-09.
 - 2026-12-07: +relation combines-with AG-20261207-02.
 - 2026-12-07: +relation alternative-to PT-20261207-01.
 - 2026-11-26: A second independent group (Lee et al., 2611.31427) reproduces harness interference in distillation and names interface competence as the cause; emerging → replicated.

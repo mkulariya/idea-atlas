@@ -13,11 +13,12 @@ scores: {novelty: 4, leverage: 4, evidence: 4, generality: 4, actionability: 4, 
 power: 80
 evidence: B
 first_seen: '2026-12-24'
-last_updated: '2026-12-24'
+last_updated: '2026-12-28'
 sources:
 - {arxiv: '2612.36344', title: 'How Much of Agent-Benchmark Progress Is Certifiable?', role: origin}
 related:
 - {id: AG-20261215-05, rel: variant-of}
+- {id: AG-20261228-02, rel: combines-with}
 superseded_by: null
 ---
 
@@ -85,4 +86,5 @@ While benchmark overfitting and repository skew in SWE-bench have been discussed
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-28: +relation combines-with AG-20261228-02.
 - 2026-12-24: created from bulletin 2026-12-24 (#2).

@@ -13,10 +13,11 @@ scores: {actionability: 4, evidence: 4, generality: 3, leverage: 3, novelty: 3, 
 power: 67
 evidence: B
 first_seen: '2026-12-04'
-last_updated: '2026-12-04'
+last_updated: '2026-12-28'
 sources:
 - {arxiv: '2612.02919', title: 'Actions Without Reasons: Filling the Reasoning Gap in a Large-Scale Public Dataset of Real Coding-Agent Trajectories', role: origin}
-related: []
+related:
+- {id: PT-20261228-07, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -102,4 +103,5 @@ Closest prior work, as the authors name it: Context-CoT (Jin et al., 2026) finds
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-28: +relation alternative-to PT-20261228-07.
 - 2026-12-04: created from bulletin 2026-12-04 (#6).

@@ -13,11 +13,12 @@ scores: {novelty: 4, leverage: 4, evidence: 4, generality: 3, actionability: 4, 
 power: 77
 evidence: B
 first_seen: '2026-11-26'
-last_updated: '2026-11-26'
+last_updated: '2026-12-28'
 sources:
 - {arxiv: '2611.31427', title: 'Learning What vs. Learning How: Decomposing Task and Interface Competence in Agentic Training', role: origin}
 related:
 - {id: AG-20261123-06, rel: builds-on}
+- {id: AG-20261228-09, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -114,4 +115,5 @@ Prior work treats harness choice as an evaluation variable (Harness-Bench) or op
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-28: +relation alternative-to AG-20261228-09.
 - 2026-11-26: created from bulletin 2026-11-26 (#3).

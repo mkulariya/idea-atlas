@@ -13,7 +13,7 @@ scores: {novelty: 4, leverage: 4, evidence: 4, generality: 3, actionability: 4, 
 power: 76
 evidence: B
 first_seen: '2026-11-23'
-last_updated: '2026-12-25'
+last_updated: '2026-12-28'
 sources:
 - {arxiv: '2611.27125', title: 'When Students Fail to Learn from Teachers: Learning Dynamics of On-Policy Distillation', role: origin}
 related:
@@ -21,6 +21,7 @@ related:
 - {id: PT-20261203-01, rel: combines-with}
 - {id: PT-20261203-07, rel: alternative-to}
 - {id: PT-20261225-10, rel: alternative-to}
+- {id: PT-20261228-01, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -125,6 +126,7 @@ New here: the routing *signal* — student coverage of the teacher's top-$p$ set
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-28: +relation alternative-to PT-20261228-01.
 - 2026-12-25: +relation alternative-to PT-20261225-10.
 - 2026-12-03: +relation alternative-to PT-20261203-07.
 - 2026-12-03: +relation combines-with PT-20261203-01.

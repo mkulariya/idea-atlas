@@ -13,11 +13,13 @@ scores: {novelty: 4, leverage: 4, evidence: 4, generality: 3, actionability: 4, 
 power: 77
 evidence: B
 first_seen: '2026-12-18'
-last_updated: '2026-12-18'
+last_updated: '2026-12-28'
 sources:
 - {arxiv: '2612.26947', title: 'Confidently Noncompliant: Limits of Uncertainty-Based Monitoring for Delegated LLM Agents', role: origin}
+- {arxiv: '2612.41276', title: 'Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It', role: extends}
 related:
 - {id: AG-20261211-02, rel: alternative-to}
+- {id: AG-20261228-08, rel: combines-with}
 superseded_by: null
 ---
 
@@ -75,8 +77,12 @@ Prior work validated semantic entropy on hallucination detection (Kuhn et al., F
 
 ## Evidence log
 <!-- Append-only. Newest first. One line per source. -->
+- 2026-12-28 · extends · [Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It](https://arxiv.org/abs/2612.41276) — In a three-environment audit-budget study, the LLM judge's AUROC on vague-requirement violations was 0.34 (hotel), 0.49 (restaurant) and 0.32 (errands), below chance, and vague-requirement recall under likelihood-ratio ranking at a 10% budget was 3.4%, 1.9% and 7.5% against 10% for random auditing, while revealing the hidden limit to the judge raised restaurant recall from 0.019 to 0.126.
 - 2026-12-18 · origin · [Confidently Noncompliant: Limits of Uncertainty-Based Monitoring for Delegated LLM Agents](https://arxiv.org/abs/2612.26947) — Across 2,700 preregistered worker steps on Qwen2.5-7B and Llama-3.1-8B, semantic entropy reached AUROC 0.49 and 0.29 at flagging indirect prompt injections while a step-level requirement judge reached 0.81–0.92, and entropy OR judge caught 4/28 injected deviations versus 12/28 for the judge alone (p = 0.008).
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-28: links the audit-starvation analysis that uses the same entropy+judge monitor stack and confirms the blurred-requirement information gap.
+- 2026-12-28: +evidence from 2612.41276 (extends).
+- 2026-12-28: +relation combines-with AG-20261228-08.
 - 2026-12-18: created from bulletin 2026-12-18 (#4).

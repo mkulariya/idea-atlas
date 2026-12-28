@@ -13,13 +13,14 @@ scores: {novelty: 4, leverage: 4, evidence: 4, generality: 3, actionability: 5, 
 power: 79
 evidence: B
 first_seen: '2026-12-24'
-last_updated: '2026-12-24'
+last_updated: '2026-12-28'
 sources:
 - {arxiv: '2612.35807', title: Counterfactual Ground Truth for Credit Assignment in Agent Trajectories, role: origin}
 related:
 - {id: PT-20261217-03, rel: alternative-to}
 - {id: ENV-20261218-01, rel: alternative-to}
 - {id: PT-20261123-03, rel: alternative-to}
+- {id: ENV-20261228-10, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -89,4 +90,5 @@ Prior agent attribution work validated judges against human-labeled culprit step
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-28: +relation alternative-to ENV-20261228-10.
 - 2026-12-24: created from bulletin 2026-12-24 (#1).
