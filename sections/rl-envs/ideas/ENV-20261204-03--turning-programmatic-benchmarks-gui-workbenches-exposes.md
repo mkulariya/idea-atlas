@@ -13,13 +13,14 @@ scores: {novelty: 4, leverage: 4, evidence: 3, generality: 3, actionability: 4, 
 power: 73
 evidence: C
 first_seen: '2026-12-04'
-last_updated: '2026-12-04'
+last_updated: '2026-12-30'
 sources:
 - {arxiv: '2612.02927', title: 'CUAnything: Turning Programmatic Workflows into Computer-Use Environments', role: origin}
 related:
 - {id: ENV-20261203-06, rel: alternative-to}
 - {id: PT-20261204-02, rel: combines-with}
 - {id: ENV-20261204-08, rel: combines-with}
+- {id: AG-20261230-07, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -106,5 +107,6 @@ Closest prior work: OSWorld and OSWorld 2.0 (real applications, hand-built valid
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-30: +relation alternative-to AG-20261230-07.
 - 2026-12-04: +relation combines-with ENV-20261204-08.
 - 2026-12-04: created from bulletin 2026-12-04 (#3).

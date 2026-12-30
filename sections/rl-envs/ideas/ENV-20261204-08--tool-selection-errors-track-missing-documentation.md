@@ -13,13 +13,14 @@ scores: {novelty: 4, leverage: 4, evidence: 4, generality: 3, actionability: 4, 
 power: 77
 evidence: B
 first_seen: '2026-12-04'
-last_updated: '2026-12-17'
+last_updated: '2026-12-30'
 sources:
 - {arxiv: '2612.03203', title: On Tool Use and Selection Under Ambiguity, role: origin}
 related:
 - {id: ENV-20261204-03, rel: combines-with}
 - {id: ENV-20261126-01, rel: combines-with}
 - {id: AG-20261217-07, rel: alternative-to}
+- {id: AG-20261230-05, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -105,5 +106,6 @@ Closest prior work: DRAFT, Play2Prompt and ToolObserver (documentation refinemen
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-30: +relation alternative-to AG-20261230-05.
 - 2026-12-17: +relation alternative-to AG-20261217-07.
 - 2026-12-04: created from bulletin 2026-12-04 (#8).

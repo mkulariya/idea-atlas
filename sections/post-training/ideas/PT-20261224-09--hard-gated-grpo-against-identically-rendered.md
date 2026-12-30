@@ -13,12 +13,13 @@ scores: {novelty: 4, leverage: 4, evidence: 4, generality: 3, actionability: 4, 
 power: 77
 evidence: B
 first_seen: '2026-12-24'
-last_updated: '2026-12-24'
+last_updated: '2026-12-30'
 sources:
 - {arxiv: '2612.36912', title: 'Learning to Surpass: Training Tool-Using Agents with Anchored Feedback', role: origin}
 related:
 - {id: PT-20261224-08, rel: alternative-to}
 - {id: PT-20261224-05, rel: combines-with}
+- {id: PT-20261230-04, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -88,4 +89,5 @@ Rather than imputing synthetic tool traces for SFT or using fragile pointwise ju
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-30: +relation alternative-to PT-20261230-04.
 - 2026-12-24: created from bulletin 2026-12-24 (#9).

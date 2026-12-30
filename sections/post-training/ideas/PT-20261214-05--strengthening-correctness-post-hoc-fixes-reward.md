@@ -13,10 +13,11 @@ scores: {novelty: 4, leverage: 3, evidence: 4, generality: 3, actionability: 4, 
 power: 71
 evidence: B
 first_seen: '2026-12-14'
-last_updated: '2026-12-14'
+last_updated: '2026-12-30'
 sources:
 - {arxiv: '2612.16238', title: 'When Style Overrides Correctness: Post-Hoc Correctness Strengthening in Reward Models', role: origin}
-related: []
+related:
+- {id: ENV-20261230-02, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -113,4 +114,5 @@ Closest prior work named by the authors: training-time mitigations (causal augme
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-30: +relation alternative-to ENV-20261230-02.
 - 2026-12-14: created from bulletin 2026-12-14 (#5).

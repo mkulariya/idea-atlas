@@ -13,12 +13,13 @@ scores: {actionability: 4, evidence: 4, generality: 2, leverage: 3, novelty: 3, 
 power: 63
 evidence: B
 first_seen: '2026-12-03'
-last_updated: '2026-12-24'
+last_updated: '2026-12-30'
 sources:
 - {arxiv: '2612.02313', title: 'When Does Feedback Help? Evaluating Feedback for Iterative Refinement in Coding Agents', role: origin}
 related:
 - {id: AG-20261224-04, rel: combines-with}
 - {id: AG-20261224-06, rel: alternative-to}
+- {id: AG-20261230-09, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -94,6 +95,7 @@ Self-refine (Madaan et al., 2023), Reflexion (Shinn et al., 2023) and execution-
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-30: +relation alternative-to AG-20261230-09.
 - 2026-12-24: +relation alternative-to AG-20261224-06.
 - 2026-12-24: +relation combines-with AG-20261224-04.
 - 2026-12-03: created from bulletin 2026-12-03 (#4).

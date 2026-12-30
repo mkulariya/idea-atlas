@@ -13,7 +13,7 @@ scores: {novelty: 4, leverage: 4, evidence: 4, generality: 3, actionability: 4, 
 power: 77
 evidence: B
 first_seen: '2026-12-24'
-last_updated: '2026-12-24'
+last_updated: '2026-12-30'
 sources:
 - {arxiv: '2612.36303', title: 'When Does the Harness Matter for LLM-Driven Discovery?', role: origin}
 related:
@@ -21,6 +21,7 @@ related:
 - {id: AG-20261207-02, rel: combines-with}
 - {id: AG-20261218-11, rel: combines-with}
 - {id: AG-20261224-06, rel: combines-with}
+- {id: AG-20261230-07, rel: combines-with}
 superseded_by: null
 ---
 
@@ -89,5 +90,6 @@ This is the first controlled cross-domain benchmark of independently built LLM d
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-30: +relation combines-with AG-20261230-07.
 - 2026-12-24: +relation combines-with AG-20261224-06.
 - 2026-12-24: created from bulletin 2026-12-24 (#4).

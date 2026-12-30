@@ -13,12 +13,13 @@ scores: {novelty: 4, leverage: 4, evidence: 4, generality: 4, actionability: 3, 
 power: 78
 evidence: B
 first_seen: '2026-12-14'
-last_updated: '2026-12-14'
+last_updated: '2026-12-30'
 sources:
 - {arxiv: '2612.17333', title: 'Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?', role: origin}
 related:
 - {id: ENV-20261126-10, rel: alternative-to}
 - {id: ENV-20261123-10, rel: combines-with}
+- {id: ENV-20261230-10, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -105,4 +106,5 @@ Closest prior work in the paper's comparisons includes benchmarks on small-scale
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-30: +relation alternative-to ENV-20261230-10.
 - 2026-12-14: created from bulletin 2026-12-14 (#6).

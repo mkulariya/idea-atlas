@@ -13,7 +13,7 @@ scores: {novelty: 3, leverage: 4, evidence: 4, generality: 3, actionability: 5, 
 power: 73
 evidence: B
 first_seen: '2026-12-10'
-last_updated: '2026-12-25'
+last_updated: '2026-12-30'
 sources:
 - {arxiv: '2612.12493', title: Recoverable Context Compression for Long-Horizon LLM Agents, role: origin}
 related:
@@ -22,6 +22,7 @@ related:
 - {id: AG-20261210-03, rel: combines-with}
 - {id: AG-20261215-09, rel: has-variant}
 - {id: AG-20261225-07, rel: alternative-to}
+- {id: AG-20261230-08, rel: has-variant}
 superseded_by: null
 ---
 
@@ -118,6 +119,7 @@ Closest work named in the paper: MemGPT (evicts to an external store, retrieves 
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-30: +relation has-variant AG-20261230-08.
 - 2026-12-25: +relation alternative-to AG-20261225-07.
 - 2026-12-15: +relation has-variant AG-20261215-09.
 - 2026-12-10: +relation combines-with AG-20261210-03.

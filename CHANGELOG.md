@@ -17,6 +17,10 @@ One entry per day, newest first. Past entries are never edited.
 
 
 
+
+## 2026-12-30
+- NEW: AG-20261230-01 A colleague's reported answer stops LLM agents from fetching the evidence behind it; ENV-20261230-02 A 4B criterion-vector verifier trained for invariance nearly matches a 120B judge; PT-20261230-03 Withhold the solution from the self-teacher at high-entropy reasoning forks; PT-20261230-04 Split GRPO advantages by feasibility so valid outputs are never pushed down; AG-20261230-05 Most tool-call failures that survive schema enforcement are wrong argument values; ENV-20261230-06 Judge query-specific reasoning steps per segment to stop rubric-reward length inflation; AG-20261230-07 Functionally identical website implementations reorder web-agent rankings and break task termination; AG-20261230-08 Keep evicted evidence as pointers and reset candidate-specific judgments on hypothesis switch (variant); AG-20261230-09 Iterated tree search with windowed path scores and same-state merging scales coding agents; ENV-20261230-10 Score paper-derived science environments by their weakest metric, gated by validity
+
 ## 2026-12-28
 - NEW: PT-20261228-01 Reflection contrast, not reference solutions, drives On-Policy Self-Distillation; AG-20261228-02 Calibrated IRT stopping cuts agent benchmark executions by up to 80%; PT-20261228-03 Periodic drift-guided LoRA pruning strips subliminal traits without harming skills; AG-20261228-04 Parameter-level delegation receipts separate agent memory from tool-call permission; PT-20261228-05 Matching visual query format lets text-only training align VLM safety; AG-20261228-06 Invoking coding-agent memory only after solo retries fail bounds worst-case harm; PT-20261228-07 Step-level policy-invariant masking beats trajectory-level LLM filtering for agent SFT; AG-20261228-08 Likelihood-ratio oversight starves monitor-blind violation types below random auditing; AG-20261228-09 Evolving modular agent harnesses and internalizing traces beats static-harness scaling (variant); ENV-20261228-10 Counterfactual tool edits expose verified agent refusals with identical failed traces
 
