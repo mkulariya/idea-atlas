@@ -13,7 +13,7 @@ scores: {novelty: 4, leverage: 3, evidence: 4, generality: 3, actionability: 4, 
 power: 71
 evidence: B
 first_seen: '2026-12-17'
-last_updated: '2026-12-28'
+last_updated: '2026-12-31'
 sources:
 - {arxiv: '2612.24730', title: 'T$^2$-Cache: Selective Procedural Memory Intervention for Search Agents', role: origin}
 related:
@@ -22,6 +22,7 @@ related:
 - {id: AG-20261225-06, rel: alternative-to}
 - {id: AG-20261225-12, rel: alternative-to}
 - {id: AG-20261228-06, rel: alternative-to}
+- {id: AG-20261231-03, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -107,6 +108,7 @@ Named prior work: Search-R1 and experience-reuse methods for agents (raw traject
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-31: +relation alternative-to AG-20261231-03.
 - 2026-12-28: +relation alternative-to AG-20261228-06.
 - 2026-12-25: +relation alternative-to AG-20261225-12.
 - 2026-12-25: +relation alternative-to AG-20261225-06.

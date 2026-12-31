@@ -18,6 +18,10 @@ One entry per day, newest first. Past entries are never edited.
 
 
 
+
+## 2026-12-31
+- NEW: AG-20261231-01 Judges validated against benchmark labels inherit the labels' blind spots; PT-20261231-02 Give the PPO critic the grader's rubric, tests or verification script; AG-20261231-03 Outcome-labeled agent memories teach the wrong lessons in noisy-reward domains; ENV-20261231-04 Build the artifact first, then a mutation-tested verifier, then write the task; AG-20261231-05 Policy SOPs need light guidance; decision procedures need correctly labeled worked examples; AG-20261231-06 Score handoff receivers on wrong commits and completion in paired hidden worlds; AG-20261231-07 Reasoning models read the prompt once; refreshing mentioned rows repairs most misreads; ENV-20261231-08 Self-generated curricula drift toward easy tasks while pass rates look healthy; PT-20261231-09 Privileged critics help mainly by sharpening negative feedback on failed attempts; AG-20261231-10 Stated and enacted agent safety diverge; same-case preference pairs shrink the gap
+
 ## 2026-12-30
 - NEW: AG-20261230-01 A colleague's reported answer stops LLM agents from fetching the evidence behind it; ENV-20261230-02 A 4B criterion-vector verifier trained for invariance nearly matches a 120B judge; PT-20261230-03 Withhold the solution from the self-teacher at high-entropy reasoning forks; PT-20261230-04 Split GRPO advantages by feasibility so valid outputs are never pushed down; AG-20261230-05 Most tool-call failures that survive schema enforcement are wrong argument values; ENV-20261230-06 Judge query-specific reasoning steps per segment to stop rubric-reward length inflation; AG-20261230-07 Functionally identical website implementations reorder web-agent rankings and break task termination; AG-20261230-08 Keep evicted evidence as pointers and reset candidate-specific judgments on hypothesis switch (variant); AG-20261230-09 Iterated tree search with windowed path scores and same-state merging scales coding agents; ENV-20261230-10 Score paper-derived science environments by their weakest metric, gated by validity
 

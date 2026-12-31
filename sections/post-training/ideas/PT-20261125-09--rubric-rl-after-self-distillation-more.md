@@ -13,12 +13,13 @@ scores: {novelty: 3, leverage: 4, evidence: 4, generality: 3, actionability: 3, 
 power: 69
 evidence: B
 first_seen: '2026-11-25'
-last_updated: '2026-11-25'
+last_updated: '2026-12-31'
 sources:
 - {arxiv: '2611.30090', title: Post-Training Agents for Long-Document Reasoning, role: origin}
 related:
 - {id: AG-20261123-09, rel: alternative-to}
 - {id: ENV-20261125-11, rel: has-variant}
+- {id: PT-20261231-02, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -99,5 +100,6 @@ Connections: idea 11 isolates the rubric-reward design used in rounds 2 and 3. I
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-31: +relation alternative-to PT-20261231-02.
 - 2026-11-25: +relation has-variant ENV-20261125-11.
 - 2026-11-25: created from bulletin 2026-11-25 (#9).

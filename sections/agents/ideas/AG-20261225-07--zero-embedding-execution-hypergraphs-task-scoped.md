@@ -13,13 +13,14 @@ scores: {novelty: 4, leverage: 4, evidence: 4, generality: 3, actionability: 4, 
 power: 77
 evidence: B
 first_seen: '2026-12-25'
-last_updated: '2026-12-28'
+last_updated: '2026-12-31'
 sources:
 - {arxiv: '2612.38062', title: 'SMASH: Structured Memory from Agent Session Hypergraphs', role: origin}
 related:
 - {id: AG-20261210-02, rel: alternative-to}
 - {id: AG-20261204-04, rel: alternative-to}
 - {id: AG-20261228-04, rel: alternative-to}
+- {id: AG-20261231-06, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -83,5 +84,6 @@ Prior agent memory systems rely on vector embeddings, write-time compression, or
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-31: +relation alternative-to AG-20261231-06.
 - 2026-12-28: +relation alternative-to AG-20261228-04.
 - 2026-12-25: created from bulletin 2026-12-25 (#7).

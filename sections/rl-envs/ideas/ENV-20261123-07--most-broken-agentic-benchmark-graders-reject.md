@@ -13,7 +13,7 @@ scores: {novelty: 4, leverage: 4, evidence: 3, generality: 4, actionability: 5, 
 power: 79
 evidence: C
 first_seen: '2026-11-23'
-last_updated: '2026-12-25'
+last_updated: '2026-12-31'
 sources:
 - {arxiv: '2611.27622', title: Benchmarks' Last Exam, role: origin}
 related:
@@ -29,6 +29,7 @@ related:
 - {id: ENV-20261218-03, rel: alternative-to}
 - {id: ENV-20261225-01, rel: alternative-to}
 - {id: ENV-20261225-05, rel: alternative-to}
+- {id: AG-20261231-01, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -128,6 +129,7 @@ Prior audits examined one benchmark family (label errors in MMLU, human-verified
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-31: +relation alternative-to AG-20261231-01.
 - 2026-12-25: +relation alternative-to ENV-20261225-05.
 - 2026-12-25: +relation alternative-to ENV-20261225-01.
 - 2026-12-18: +relation alternative-to ENV-20261218-03.

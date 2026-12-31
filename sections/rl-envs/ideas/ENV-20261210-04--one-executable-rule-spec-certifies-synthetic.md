@@ -13,7 +13,7 @@ scores: {actionability: 4, evidence: 3, generality: 3, leverage: 4, novelty: 4, 
 power: 72
 evidence: C
 first_seen: '2026-12-10'
-last_updated: '2026-12-10'
+last_updated: '2026-12-31'
 sources:
 - {arxiv: '2612.13448', title: 'OfficeRL: Training Office-Editing Agents via Verified Task Synthesis', role: origin}
 related:
@@ -21,6 +21,7 @@ related:
 - {id: ENV-20261125-11, rel: alternative-to}
 - {id: ENV-20261123-07, rel: combines-with}
 - {id: ENV-20261210-08, rel: combines-with}
+- {id: ENV-20261231-04, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -106,6 +107,7 @@ Named prior work: OfficeBench, OfficeEval (deterministic OOXML checks, closest t
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-31: +relation alternative-to ENV-20261231-04.
 - 2026-12-10: link the Rosetta idea its Connections section already names, as the same gated-secondary-reward pattern in a decompilation verifier.
 - 2026-12-10: +relation combines-with ENV-20261210-08.
 - 2026-12-10: created from bulletin 2026-12-10 (#4).

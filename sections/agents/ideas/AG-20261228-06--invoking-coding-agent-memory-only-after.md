@@ -13,11 +13,12 @@ scores: {novelty: 4, leverage: 3, evidence: 4, generality: 4, actionability: 5, 
 power: 77
 evidence: B
 first_seen: '2026-12-28'
-last_updated: '2026-12-28'
+last_updated: '2026-12-31'
 sources:
 - {arxiv: '2612.41406', title: 'Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss', role: origin}
 related:
 - {id: AG-20261217-08, rel: alternative-to}
+- {id: AG-20261231-03, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -92,4 +93,5 @@ Prior coding-agent memory systems (RAG over past PRs, episodic skill libraries, 
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-31: +relation alternative-to AG-20261231-03.
 - 2026-12-28: created from bulletin 2026-12-28 (#6).

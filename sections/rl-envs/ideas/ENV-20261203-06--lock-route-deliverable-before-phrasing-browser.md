@@ -13,7 +13,7 @@ scores: {actionability: 4, evidence: 4, generality: 3, leverage: 4, novelty: 4, 
 power: 77
 evidence: B
 first_seen: '2026-12-03'
-last_updated: '2026-12-04'
+last_updated: '2026-12-31'
 sources:
 - {arxiv: '2612.02298', title: 'WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents', role: origin}
 related:
@@ -22,6 +22,7 @@ related:
 - {id: AG-20261125-10, rel: combines-with}
 - {id: ENV-20261203-10, rel: alternative-to}
 - {id: ENV-20261204-03, rel: alternative-to}
+- {id: ENV-20261231-04, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -91,6 +92,7 @@ Existing browser benchmarks are largely single-site or short, and are graded on 
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-31: +relation alternative-to ENV-20261231-04.
 - 2026-12-04: +relation alternative-to ENV-20261204-03.
 - 2026-12-03: +relation alternative-to ENV-20261203-10.
 - 2026-12-03: created from bulletin 2026-12-03 (#6).

@@ -13,7 +13,7 @@ scores: {novelty: 4, leverage: 4, evidence: 4, generality: 3, actionability: 5, 
 power: 79
 evidence: B
 first_seen: '2026-12-24'
-last_updated: '2026-12-24'
+last_updated: '2026-12-31'
 sources:
 - {arxiv: '2612.36177', title: 'Rewriting Their Own Rules: Verifier Signals and Specification Violations in Self-Improving LLM Agents', role: origin}
 related:
@@ -21,6 +21,7 @@ related:
 - {id: ENV-20261211-01, rel: alternative-to}
 - {id: AG-20261218-10, rel: combines-with}
 - {id: ENV-20261123-10, rel: alternative-to}
+- {id: AG-20261231-01, rel: combines-with}
 superseded_by: null
 ---
 
@@ -88,4 +89,5 @@ Prior work showed that held-out verifiers reduce reward hacking after evolution,
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-31: +relation combines-with AG-20261231-01.
 - 2026-12-24: created from bulletin 2026-12-24 (#7).

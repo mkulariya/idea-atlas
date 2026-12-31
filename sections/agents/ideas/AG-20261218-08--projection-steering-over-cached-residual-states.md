@@ -13,11 +13,12 @@ scores: {novelty: 4, leverage: 3, evidence: 4, generality: 3, actionability: 2, 
 power: 68
 evidence: B
 first_seen: '2026-12-18'
-last_updated: '2026-12-18'
+last_updated: '2026-12-31'
 sources:
 - {arxiv: '2612.25827', title: Recovering Tool Caches from Mutable Contexts via Projection Steering, role: origin}
 related:
 - {id: AG-20261218-02, rel: combines-with}
+- {id: AG-20261231-07, rel: combines-with}
 superseded_by: null
 ---
 
@@ -77,4 +78,5 @@ Prior position-independent caching methods (EPIC, CacheBlend, ProphetKV, LinearK
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-31: +relation combines-with AG-20261231-07.
 - 2026-12-18: created from bulletin 2026-12-18 (#8).

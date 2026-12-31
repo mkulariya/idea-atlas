@@ -13,13 +13,14 @@ scores: {novelty: 4, leverage: 3, evidence: 3, generality: 4, actionability: 4, 
 power: 71
 evidence: C
 first_seen: '2026-12-28'
-last_updated: '2026-12-28'
+last_updated: '2026-12-31'
 sources:
 - {arxiv: '2612.40487', title: 'Same Trace, Opposite Outcomes: Auditing Successful Agent Trajectories with Counterfactual Tools', role: origin}
 related:
 - {id: ENV-20261126-01, rel: combines-with}
 - {id: PT-20261224-01, rel: alternative-to}
 - {id: PT-20261228-07, rel: alternative-to}
+- {id: AG-20261231-06, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -91,4 +92,5 @@ Standard RFT data curation trusts outcome verifiers unconditionally, and even pr
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2026-12-31: +relation alternative-to AG-20261231-06.
 - 2026-12-28: created from bulletin 2026-12-28 (#10).
