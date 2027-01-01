@@ -13,12 +13,13 @@ scores: {novelty: 4, leverage: 4, evidence: 4, generality: 3, actionability: 4, 
 power: 77
 evidence: B
 first_seen: '2026-12-25'
-last_updated: '2026-12-25'
+last_updated: '2027-01-01'
 sources:
 - {arxiv: '2612.38570', title: 'Memory as Program: Should Agents Run Their Experience Instead of Rereading It?', role: origin}
 related:
 - {id: AG-20261217-08, rel: alternative-to}
 - {id: AG-20261225-12, rel: alternative-to}
+- {id: AG-20270101-08, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -83,5 +84,6 @@ Prior work mostly improved how text memories are summarized or retrieved. MemAP 
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2027-01-01: +relation alternative-to AG-20270101-08.
 - 2026-12-25: +relation alternative-to AG-20261225-12.
 - 2026-12-25: created from bulletin 2026-12-25 (#6).

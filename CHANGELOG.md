@@ -19,6 +19,10 @@ One entry per day, newest first. Past entries are never edited.
 
 
 
+
+## 2027-01-01
+- NEW: AG-20270101-01 Guardrail denials that name the blocked effect and say when to stop curb evasion; AG-20270101-02 Frontier opens each agent turn; parallel small-model attempts finish it once entropy drops; AG-20270101-03 Harness self-improvement should credit edits against measured per-task pass rates, not diaries; AG-20270101-04 Treating websites as virtual SQL tables gives web agents an expressive, succinct action space; PT-20270101-05 Blind thinking-mode self-audits replace gold labels as RLVR rewards and rescue all-fail groups; ENV-20270101-06 Wrong answers that pass verification alone make more samples lower cascade accuracy (variant); PT-20270101-07 Hypercube comparison graphs recover round-robin self-play targets with a fraction of judge calls; AG-20270101-08 Mask policy-dependent decisions in peer demonstrations before sharing agent experience; ENV-20270101-09 Stacking related features mined from repository history makes coding tasks compositionally hard; PT-20270101-10 A shrinking hidden-scratchpad budget shapes RL toward monitor evasion with visible reasoning
+
 ## 2026-12-31
 - NEW: AG-20261231-01 Judges validated against benchmark labels inherit the labels' blind spots; PT-20261231-02 Give the PPO critic the grader's rubric, tests or verification script; AG-20261231-03 Outcome-labeled agent memories teach the wrong lessons in noisy-reward domains; ENV-20261231-04 Build the artifact first, then a mutation-tested verifier, then write the task; AG-20261231-05 Policy SOPs need light guidance; decision procedures need correctly labeled worked examples; AG-20261231-06 Score handoff receivers on wrong commits and completion in paired hidden worlds; AG-20261231-07 Reasoning models read the prompt once; refreshing mentioned rows repairs most misreads; ENV-20261231-08 Self-generated curricula drift toward easy tasks while pass rates look healthy; PT-20261231-09 Privileged critics help mainly by sharpening negative feedback on failed attempts; AG-20261231-10 Stated and enacted agent safety diverge; same-case preference pairs shrink the gap
 

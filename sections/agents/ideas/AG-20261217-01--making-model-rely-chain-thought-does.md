@@ -13,13 +13,14 @@ scores: {novelty: 4, leverage: 4, evidence: 4, generality: 3, actionability: 5, 
 power: 79
 evidence: B
 first_seen: '2026-12-17'
-last_updated: '2026-12-24'
+last_updated: '2027-01-01'
 sources:
 - {arxiv: '2612.22997', title: Chain-of-Thought Reliance does not Guarantee Monitorability, role: origin}
 related:
 - {id: AG-20261203-03, rel: alternative-to}
 - {id: AG-20261211-02, rel: alternative-to}
 - {id: PT-20261224-03, rel: alternative-to}
+- {id: PT-20270101-10, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -112,5 +113,6 @@ The closest prior work the paper names is the argument of Emmons et al. (2025) t
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2027-01-01: +relation alternative-to PT-20270101-10.
 - 2026-12-24: +relation alternative-to PT-20261224-03.
 - 2026-12-17: created from bulletin 2026-12-17 (#1).

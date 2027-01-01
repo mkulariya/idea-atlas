@@ -13,13 +13,14 @@ scores: {novelty: 4, leverage: 4, evidence: 4, generality: 3, actionability: 5, 
 power: 79
 evidence: B
 first_seen: '2026-12-14'
-last_updated: '2026-12-14'
+last_updated: '2027-01-01'
 sources:
 - {arxiv: '2612.16090', title: 'ExperienceReaderBench: Diagnosing Whether Language Models Can Apply Supplied Experience', role: origin}
 related:
 - {id: ENV-20261211-04, rel: combines-with}
 - {id: AG-20261214-02, rel: combines-with}
 - {id: AG-20261127-11, rel: alternative-to}
+- {id: AG-20270101-08, rel: combines-with}
 superseded_by: null
 ---
 
@@ -103,4 +104,5 @@ Closest prior work is the experience-memory literature for agents (storing and r
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2027-01-01: +relation combines-with AG-20270101-08.
 - 2026-12-14: created from bulletin 2026-12-14 (#3).

@@ -13,7 +13,7 @@ scores: {novelty: 4, leverage: 4, evidence: 4, generality: 3, actionability: 5, 
 power: 78
 evidence: B
 first_seen: '2026-12-11'
-last_updated: '2026-12-30'
+last_updated: '2027-01-01'
 sources:
 - {arxiv: '2612.14890', title: 'One More Step Makes a Difference: Trajectory Shaping via In-Context Self-Guidance for LLM Reinforcement Learning', role: origin}
 related:
@@ -21,6 +21,7 @@ related:
 - {id: ENV-20261207-04, rel: alternative-to}
 - {id: PT-20261211-10, rel: alternative-to}
 - {id: PT-20261230-04, rel: alternative-to}
+- {id: PT-20270101-05, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -106,6 +107,7 @@ My read: this is a small modification of the rollout procedure rather than a new
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2027-01-01: +relation alternative-to PT-20270101-05.
 - 2026-12-30: +relation alternative-to PT-20261230-04.
 - 2026-12-11: +relation alternative-to PT-20261211-10.
 - 2026-12-11: created from bulletin 2026-12-11 (#8).

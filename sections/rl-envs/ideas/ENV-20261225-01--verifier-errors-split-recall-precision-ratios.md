@@ -13,13 +13,14 @@ scores: {novelty: 4, leverage: 4, evidence: 4, generality: 4, actionability: 5, 
 power: 83
 evidence: B
 first_seen: '2026-12-25'
-last_updated: '2026-12-25'
+last_updated: '2027-01-01'
 sources:
 - {arxiv: '2612.39507', title: 'The Goodhart mirage: how frontier benchmarks distort rankings and inflate optimization gains', role: origin}
 related:
 - {id: ENV-20261123-07, rel: alternative-to}
 - {id: ENV-20261123-10, rel: alternative-to}
 - {id: ENV-20261225-05, rel: alternative-to}
+- {id: ENV-20270101-06, rel: has-variant}
 superseded_by: null
 ---
 
@@ -85,5 +86,6 @@ Prior benchmark audits examined individual coding suites in isolation. This pape
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2027-01-01: +relation has-variant ENV-20270101-06.
 - 2026-12-25: +relation alternative-to ENV-20261225-05.
 - 2026-12-25: created from bulletin 2026-12-25 (#1).

@@ -13,12 +13,13 @@ scores: {novelty: 3, leverage: 3, evidence: 4, generality: 2, actionability: 3, 
 power: 60
 evidence: B
 first_seen: '2026-11-27'
-last_updated: '2026-12-03'
+last_updated: '2027-01-01'
 sources:
 - {arxiv: '2611.33402', title: 'Partial Routing: Trace-Tuned Delegation for Resource-Efficient Agentic Workflows', role: origin}
 related:
 - {id: AG-20261126-02, rel: variant-of}
 - {id: PT-20261203-05, rel: alternative-to}
+- {id: AG-20270101-02, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -99,5 +100,6 @@ Prior approaches cited: task-level routers (RouteLLM, FrugalGPT, Jev), subtask r
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2027-01-01: +relation alternative-to AG-20270101-02.
 - 2026-12-03: +relation alternative-to PT-20261203-05.
 - 2026-11-27: created from bulletin 2026-11-27 (#7).

@@ -13,13 +13,14 @@ scores: {novelty: 4, leverage: 4, evidence: 4, generality: 3, actionability: 4, 
 power: 78
 evidence: B
 first_seen: '2026-12-24'
-last_updated: '2026-12-24'
+last_updated: '2027-01-01'
 sources:
 - {arxiv: '2612.35873', title: Chain-of-Thought Controllability Evaluations are Underelicited, role: origin}
 related:
 - {id: AG-20261217-01, rel: alternative-to}
 - {id: PT-20261204-07, rel: alternative-to}
 - {id: PT-20261224-10, rel: alternative-to}
+- {id: PT-20270101-10, rel: alternative-to}
 superseded_by: null
 ---
 
@@ -85,5 +86,7 @@ Prior work concluded that current reasoning models have very low CoT controllabi
 
 ## Revision history
 <!-- Append-only. Newest first. -->
+- 2027-01-01: +relation alternative-to PT-20270101-10, a different elicitation mechanism (RL with a shrinking hidden scratchpad) against CoT monitors.
+- 2027-01-01: +relation alternative-to PT-20270101-10.
 - 2026-12-24: +relation alternative-to PT-20261224-10.
 - 2026-12-24: created from bulletin 2026-12-24 (#3).
